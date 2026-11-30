@@ -1,6 +1,6 @@
 {
   "schema_version": "market-data-v2",
-  "generated_at": "2026-11-30 17:11:06 CST",
+  "generated_at": "2026-11-30 20:58:01 CST",
   "generated_timezone": "Asia/Taipei",
   "market_mode": "full",
   "privacy_note": "This file contains market data only. No personal holdings, cash, target allocation, or buy/sell recommendations are included.",
@@ -10,11 +10,11 @@
     "lookback_start": "2026-09-01",
     "lookback_end": "2026-11-30",
     "market_margin": {
-      "date": "2026-11-27",
-      "today_balance": 430171978000,
-      "yesterday_balance": 434484476000,
-      "delta": -4312498000,
-      "freshness": "weekend_or_holiday_possible"
+      "date": "2026-11-30",
+      "today_balance": 431064581000,
+      "yesterday_balance": 430171978000,
+      "delta": 892603000,
+      "freshness": "fresh"
     },
     "stocks": {
       "0050": {
@@ -31,9 +31,9 @@
         "investment_trust_buy_sell": 5617000,
         "dealer_self_buy_sell": 3736000,
         "dealer_hedging_buy_sell": 8538354,
-        "margin_date": "2026-11-27",
-        "margin_today_balance": 57281,
-        "margin_delta_estimated": -1728,
+        "margin_date": "2026-11-30",
+        "margin_today_balance": 52040,
+        "margin_delta_estimated": -5241,
         "technical": {
           "pct_change_5d": 11.379310344827598,
           "pct_change_20d": -6.916426512968288,
@@ -45,7 +45,7 @@
         "freshness": {
           "price": "fresh",
           "institutional": "fresh",
-          "margin": "weekend_or_holiday_possible"
+          "margin": "fresh"
         }
       },
       "00988A": {
@@ -62,9 +62,9 @@
         "investment_trust_buy_sell": 0,
         "dealer_self_buy_sell": 0,
         "dealer_hedging_buy_sell": 6363000,
-        "margin_date": "2026-11-27",
-        "margin_today_balance": 22632,
-        "margin_delta_estimated": 328,
+        "margin_date": "2026-11-30",
+        "margin_today_balance": 21293,
+        "margin_delta_estimated": -1339,
         "technical": {
           "pct_change_5d": 6.042553191489364,
           "pct_change_20d": -13.231197771587732,
@@ -76,7 +76,7 @@
         "freshness": {
           "price": "fresh",
           "institutional": "fresh",
-          "margin": "weekend_or_holiday_possible"
+          "margin": "fresh"
         }
       },
       "6005": {
@@ -93,9 +93,9 @@
         "investment_trust_buy_sell": 0,
         "dealer_self_buy_sell": 0,
         "dealer_hedging_buy_sell": 0,
-        "margin_date": "2026-11-27",
-        "margin_today_balance": 4403,
-        "margin_delta_estimated": 84,
+        "margin_date": "2026-11-30",
+        "margin_today_balance": 4393,
+        "margin_delta_estimated": -10,
         "technical": {
           "pct_change_5d": 5.689277899343526,
           "pct_change_20d": -20.559210526315784,
@@ -107,7 +107,7 @@
         "freshness": {
           "price": "fresh",
           "institutional": "fresh",
-          "margin": "weekend_or_holiday_possible"
+          "margin": "fresh"
         }
       }
     }
@@ -224,21 +224,21 @@
       "^VIX": {
         "date": "2026-11-30",
         "open": 23.260000228881836,
-        "high": 23.34000015258789,
+        "high": 24.049999237060547,
         "low": 23.209999084472656,
-        "close": 23.329999923706055,
+        "close": 23.579999923706055,
         "previous_close": 23.809999465942383,
-        "pct_change": -2.0159578034552927,
+        "pct_change": -0.9659787794843,
         "volume": 0.0,
-        "intraday_or_latest_price": 23.329999923706055,
-        "intraday_vs_previous_close_pct": -2.0159578034552927,
+        "intraday_or_latest_price": 23.579999923706055,
+        "intraday_vs_previous_close_pct": -0.9659787794843,
         "technical": {
-          "pct_change_5d": -12.359131524437961,
-          "pct_change_20d": 10.307330234019506,
+          "pct_change_5d": -11.419988052918818,
+          "pct_change_20d": 11.489363352265825,
           "high_52w": 40.029998779296875,
           "low_52w": 13.380000114440918,
-          "pct_from_52w_high": -41.71870938009595,
-          "pct_from_52w_low": 74.36472140628898
+          "pct_from_52w_high": -41.094177759752014,
+          "pct_from_52w_low": 76.23318177894755
         },
         "freshness": "fresh"
       },
