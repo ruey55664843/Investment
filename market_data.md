@@ -1,6 +1,6 @@
 # Public Market Data
 
-- Generated at: 2026-12-01 14:32:10 CST
+- Generated at: 2026-12-01 19:17:57 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
@@ -14,45 +14,45 @@
 - Freshness: fresh
 
 ### 0050 元大台灣50
-- Price date: 2026-11-30
-- Open: 95.35
-- High: 97.15
-- Low: 94.45
-- Close: 96.9
-- Spread: 4.5
-- Trading volume: 182808808
-- Foreign investor buy/sell: 42643203
-- Investment trust buy/sell: 5617000
+- Price date: 2026-12-01
+- Open: 97.0
+- High: 99.8
+- Low: 96.75
+- Close: 97.9
+- Spread: 1.0
+- Trading volume: 158046454
+- Foreign investor buy/sell: 22492653
+- Investment trust buy/sell: 6859000
 - Margin delta estimated: -5241
-- Technical: {'pct_change_5d': 11.379310344827598, 'pct_change_20d': -6.916426512968288, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -16.824034334763947, 'pct_from_60d_low': 14.742451154529302}
+- Technical: {'pct_change_5d': 2.298850574712641, 'pct_change_20d': -2.6838966202783143, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -15.965665236051496, 'pct_from_60d_low': 15.926583777383074}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
 ### 00988A 主動統一台股增長
-- Price date: 2026-11-30
-- Open: 12.39
-- High: 12.49
-- Low: 12.3
-- Close: 12.46
-- Spread: 0.35
-- Trading volume: 14147134
-- Foreign investor buy/sell: 789534
+- Price date: 2026-12-01
+- Open: 12.67
+- High: 12.9
+- Low: 12.64
+- Close: 12.78
+- Spread: 0.32
+- Trading volume: 21454835
+- Foreign investor buy/sell: -1430800
 - Investment trust buy/sell: 0
 - Margin delta estimated: -1339
-- Technical: {'pct_change_5d': 6.042553191489364, 'pct_change_20d': -13.231197771587732, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -29.20454545454546, 'pct_from_60d_low': 7.321274763135244}
+- Technical: {'pct_change_5d': 4.754098360655745, 'pct_change_20d': -5.192878338278939, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -27.38636363636364, 'pct_from_60d_low': 10.077519379844958}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
 ### 6005 群益證
-- Price date: 2026-11-30
+- Price date: 2026-12-01
 - Open: 24.2
-- High: 24.4
-- Low: 24.05
-- Close: 24.15
-- Spread: 0.55
-- Trading volume: 4663866
-- Foreign investor buy/sell: -671414
-- Investment trust buy/sell: 0
+- High: 24.95
+- Low: 24.1
+- Close: 24.8
+- Spread: 0.65
+- Trading volume: 5403783
+- Foreign investor buy/sell: -1386949
+- Investment trust buy/sell: 351000
 - Margin delta estimated: -10
-- Technical: {'pct_change_5d': 5.689277899343526, 'pct_change_20d': -20.559210526315784, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -26.81818181818182, 'pct_from_60d_low': 9.029345372460496}
+- Technical: {'pct_change_5d': -1.195219123505975, 'pct_change_20d': -15.646258503401356, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -24.84848484848484, 'pct_from_60d_low': 11.963882618510159}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
 ## US
@@ -123,16 +123,16 @@
 - Freshness: fresh
 
 ### ^VIX
-- Date: 2026-11-30
-- Open: 23.260000228881836
-- High: 24.079999923706055
-- Low: 21.489999771118164
-- Close: 21.959999084472656
-- Previous close: 23.809999465942383
-- Pct change: -7.76984637952618
-- Intraday/latest price: 21.959999084472656
-- Intraday vs previous close pct: -7.76984637952618
-- Technical: {'pct_change_5d': -17.505640901005094, 'pct_change_20d': 3.8297847780229377, 'high_52w': 40.029998779296875, 'low_52w': 13.380000114440918, 'pct_from_52w_high': -45.14114475609189, 'pct_from_52w_low': 64.12555229182261}
+- Date: 2026-12-01
+- Open: 21.3700008392334
+- High: 21.40999984741211
+- Low: 20.639999389648438
+- Close: 20.639999389648438
+- Previous close: 21.959999084472656
+- Pct change: -6.010927822658951
+- Intraday/latest price: 20.639999389648438
+- Intraday vs previous close pct: -6.010927822658951
+- Technical: {'pct_change_5d': -21.69954889324579, 'pct_change_20d': -0.9121485105786475, 'high_52w': 40.029998779296875, 'low_52w': 13.380000114440918, 'pct_from_52w_high': -48.43867094914016, 'pct_from_52w_low': 54.260083805020784}
 - Freshness: fresh
 
 ### NVDA
