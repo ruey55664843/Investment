@@ -1,7 +1,7 @@
 # Public Market Data
 
-- Generated at: 2026-12-04 11:55:28 CST
-- Market mode: tw_intraday
+- Generated at: 2026-12-04 15:26:25 CST
+- Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
 ## Taiwan
@@ -14,45 +14,45 @@
 - Freshness: fresh
 
 ### 0050 元大台灣50
-- Price date: 2026-12-03
-- Open: 97.1
-- High: 99.4
-- Low: 97.0
-- Close: 99.2
-- Spread: 1.9
-- Trading volume: 94145212
+- Price date: 2026-12-04
+- Open: 99.75
+- High: 99.85
+- Low: 96.4
+- Close: 96.4
+- Spread: -2.8
+- Trading volume: 100787564
 - Foreign investor buy/sell: 14721555
 - Investment trust buy/sell: 3480000
 - Margin delta estimated: -2079
-- Technical: {'pct_change_5d': 6.838987614431891, 'pct_change_20d': 2.1101389603705556, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -14.849785407725324, 'pct_from_60d_low': 17.465956187092946}
+- Technical: {'pct_change_5d': 4.329004329004338, 'pct_change_20d': 4.216216216216218, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -17.25321888412017, 'pct_from_60d_low': 14.150384843102426}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
 ### 00988A 主動統一台股增長
-- Price date: 2026-12-03
-- Open: 12.9
-- High: 13.32
-- Low: 12.9
-- Close: 13.25
-- Spread: 0.6
-- Trading volume: 22618593
+- Price date: 2026-12-04
+- Open: 13.62
+- High: 13.65
+- Low: 13.12
+- Close: 13.12
+- Spread: -0.13
+- Trading volume: 21965360
 - Foreign investor buy/sell: 11565300
 - Investment trust buy/sell: 0
 - Margin delta estimated: -38
-- Technical: {'pct_change_5d': 10.324729392173193, 'pct_change_20d': 1.5325670498084198, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -24.715909090909093, 'pct_from_60d_low': 14.125753660637397}
+- Technical: {'pct_change_5d': 8.340214698596204, 'pct_change_20d': 7.452907452907431, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -25.454545454545464, 'pct_from_60d_low': 13.006029285099041}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
 ### 6005 群益證
-- Price date: 2026-12-03
-- Open: 24.75
-- High: 25.4
-- Low: 24.55
-- Close: 25.4
-- Spread: 0.7
-- Trading volume: 2980082
+- Price date: 2026-12-04
+- Open: 25.35
+- High: 25.35
+- Low: 24.6
+- Close: 24.6
+- Spread: -0.8
+- Trading volume: 3576541
 - Foreign investor buy/sell: 783332
 - Investment trust buy/sell: 353000
 - Margin delta estimated: -234
-- Technical: {'pct_change_5d': 5.833333333333335, 'pct_change_20d': -11.95840554592722, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -23.030303030303035, 'pct_from_60d_low': 14.67268623024831}
+- Technical: {'pct_change_5d': 4.237288135593209, 'pct_change_20d': -10.545454545454536, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -25.454545454545453, 'pct_from_60d_low': 11.060948081264122}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
 ## US
@@ -85,9 +85,9 @@
 
 ### ^IXIC
 - Date: 2026-12-03
-- Open: 24566.87109375
-- High: 24865.42578125
-- Low: 24506.615234375
+- Open: 24566.869140625
+- High: 24865.4296875
+- Low: 24506.609375
 - Close: 24773.01953125
 - Previous close: 24689.009765625
 - Pct change: 0.3402719121686548
