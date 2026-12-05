@@ -1,6 +1,6 @@
 {
   "schema_version": "market-data-v2",
-  "generated_at": "2026-12-05 12:32:32 CST",
+  "generated_at": "2026-12-05 21:53:52 CST",
   "generated_timezone": "Asia/Taipei",
   "market_mode": "full",
   "privacy_note": "This file contains market data only. No personal holdings, cash, target allocation, or buy/sell recommendations are included.",
@@ -160,13 +160,13 @@
       },
       "^IXIC": {
         "date": "2026-12-04",
-        "open": 24379.662109375,
-        "high": 24531.216796875,
-        "low": 24063.1328125,
+        "open": 24379.66015625,
+        "high": 24531.220703125,
+        "low": 24063.130859375,
         "close": 24186.779296875,
         "previous_close": 24773.01953125,
         "pct_change": -2.366446422227564,
-        "volume": 7696230000.0,
+        "volume": 8907170000.0,
         "intraday_or_latest_price": 24186.779296875,
         "intraday_vs_previous_close_pct": -2.366446422227564,
         "technical": {
