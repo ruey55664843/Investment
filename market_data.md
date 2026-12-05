@@ -1,6 +1,6 @@
 # Public Market Data
 
-- Generated at: 2026-12-05 21:53:52 CST
+- Generated at: 2026-12-06 05:37:26 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
@@ -11,7 +11,7 @@
 - Today balance: 436981120000
 - Yesterday balance: 437891989000
 - Delta: -910869000
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### 0050 元大台灣50
 - Price date: 2026-12-04
@@ -25,7 +25,7 @@
 - Investment trust buy/sell: 200000
 - Margin delta estimated: -796
 - Technical: {'pct_change_5d': 4.329004329004338, 'pct_change_20d': 4.216216216216218, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -17.25321888412017, 'pct_from_60d_low': 14.150384843102426}
-- Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
+- Freshness: {'price': 'weekend_or_holiday_possible', 'institutional': 'weekend_or_holiday_possible', 'margin': 'weekend_or_holiday_possible'}
 
 ### 00988A 主動統一台股增長
 - Price date: 2026-12-04
@@ -39,7 +39,7 @@
 - Investment trust buy/sell: 0
 - Margin delta estimated: -14
 - Technical: {'pct_change_5d': 8.340214698596204, 'pct_change_20d': 7.452907452907431, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -25.454545454545464, 'pct_from_60d_low': 13.006029285099041}
-- Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
+- Freshness: {'price': 'weekend_or_holiday_possible', 'institutional': 'weekend_or_holiday_possible', 'margin': 'weekend_or_holiday_possible'}
 
 ### 6005 群益證
 - Price date: 2026-12-04
@@ -53,7 +53,7 @@
 - Investment trust buy/sell: 352000
 - Margin delta estimated: 68
 - Technical: {'pct_change_5d': 4.237288135593209, 'pct_change_20d': -10.545454545454536, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -25.454545454545453, 'pct_from_60d_low': 11.060948081264122}
-- Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
+- Freshness: {'price': 'weekend_or_holiday_possible', 'institutional': 'weekend_or_holiday_possible', 'margin': 'weekend_or_holiday_possible'}
 
 ## US
 
@@ -68,7 +68,7 @@
 - Intraday/latest price: 728.0800170898438
 - Intraday vs previous close pct: -1.5016607180825314
 - Technical: {'pct_change_5d': -0.03295120715641753, 'pct_change_20d': -0.6712118567743897, 'high_52w': 781.6199951171875, 'low_52w': 629.280029296875, 'pct_from_52w_high': -6.849873130397155, 'pct_from_52w_low': 15.700480420992037}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### QQQ
 - Date: 2026-12-04
@@ -81,7 +81,7 @@
 - Intraday/latest price: 654.4099731445312
 - Intraday vs previous close pct: -2.640740405436681
 - Technical: {'pct_change_5d': 0.5253510747415646, 'pct_change_20d': 1.1374678139886463, 'high_52w': 762.8599853515625, 'low_52w': 555.5999755859375, 'pct_from_52w_high': -14.216240763637945, 'pct_from_52w_low': 17.78437759187956}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### ^IXIC
 - Date: 2026-12-04
@@ -94,7 +94,7 @@
 - Intraday/latest price: 24186.779296875
 - Intraday vs previous close pct: -2.366446422227564
 - Technical: {'pct_change_5d': 0.2373828586377691, 'pct_change_20d': -0.5273317011104228, 'high_52w': 27722.75, 'low_52w': 20690.25, 'pct_from_52w_high': -12.754761714205841, 'pct_from_52w_low': 16.899405743647367}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### SOXX
 - Date: 2026-12-04
@@ -107,7 +107,7 @@
 - Intraday/latest price: 137.60000610351562
 - Intraday vs previous close pct: -6.585198063325115
 - Technical: {'pct_change_5d': 2.63295188069943, 'pct_change_20d': 4.3214651029511275, 'high_52w': 218.64999389648438, 'low_52w': 94.80999755859375, 'pct_from_52w_high': -37.06836956571803, 'pct_from_52w_low': 45.13238017802619}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### SMH
 - Date: 2026-12-04
@@ -120,7 +120,7 @@
 - Intraday/latest price: 440.7900085449219
 - Intraday vs previous close pct: -6.048980981429208
 - Technical: {'pct_change_5d': 0.16588896749947235, 'pct_change_20d': -1.550041826795967, 'high_52w': 671.8300170898438, 'low_52w': 338.05999755859375, 'pct_from_52w_high': -34.389652541235726, 'pct_from_52w_low': 30.388100256825744}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### ^VIX
 - Date: 2026-12-04
@@ -133,7 +133,7 @@
 - Intraday/latest price: 21.670000076293945
 - Intraday vs previous close pct: 17.388955314311637
 - Technical: {'pct_change_5d': -8.987817881766336, 'pct_change_20d': -15.483617035331477, 'high_52w': 40.029998779296875, 'low_52w': 13.380000114440918, 'pct_from_52w_high': -45.86559895799582, 'pct_from_52w_low': 61.95814567225379}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### NVDA
 - Date: 2026-12-04
@@ -146,7 +146,7 @@
 - Intraday/latest price: 138.80999755859375
 - Intraday vs previous close pct: -7.810326886882891
 - Technical: {'pct_change_5d': -7.761318033243658, 'pct_change_20d': -23.56277924381276, 'high_52w': 243.3699951171875, 'low_52w': 124.5, 'pct_from_52w_high': -42.96338893718021, 'pct_from_52w_low': 11.493973942645574}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### TSM
 - Date: 2026-12-04
@@ -159,7 +159,7 @@
 - Intraday/latest price: 358.4100036621094
 - Intraday vs previous close pct: -4.690861508702115
 - Technical: {'pct_change_5d': 1.4348806749209464, 'pct_change_20d': 1.503822562109236, 'high_52w': 487.4700012207031, 'low_52w': 275.0799865722656, 'pct_from_52w_high': -26.475474846740678, 'pct_from_52w_low': 30.29301336247969}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### AVGO
 - Date: 2026-12-04
@@ -172,7 +172,7 @@
 - Intraday/latest price: 317.17999267578125
 - Intraday vs previous close pct: -7.81794784534342
 - Technical: {'pct_change_5d': 1.549592237509878, 'pct_change_20d': 8.798406340303512, 'high_52w': 495.0, 'low_52w': 278.0, 'pct_from_52w_high': -35.92323380287248, 'pct_from_52w_low': 14.093522545245051}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### MSFT
 - Date: 2026-12-04
@@ -185,7 +185,7 @@
 - Intraday/latest price: 450.0
 - Intraday vs previous close pct: -3.6629457489942063
 - Technical: {'pct_change_5d': -8.694330034058195, 'pct_change_20d': -16.033809238171504, 'high_52w': 559.1500244140625, 'low_52w': 349.20001220703125, 'pct_from_52w_high': -19.520704578067694, 'pct_from_52w_low': 28.865974876658118}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### GOOGL
 - Date: 2026-12-04
@@ -198,7 +198,7 @@
 - Intraday/latest price: 285.3900146484375
 - Intraday vs previous close pct: -2.1665273702542565
 - Technical: {'pct_change_5d': 3.7932875754629114, 'pct_change_20d': 0.9979853668556915, 'high_52w': 408.6099853515625, 'low_52w': 262.7300109863281, 'pct_from_52w_high': -30.1558882847927, 'pct_from_52w_low': 8.624824996977054}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### META
 - Date: 2026-12-04
@@ -211,7 +211,7 @@
 - Intraday/latest price: 625.7000122070312
 - Intraday vs previous close pct: -0.28844122490887525
 - Technical: {'pct_change_5d': -0.5183174846948746, 'pct_change_20d': 3.4078129395778367, 'high_52w': 779.8200073242188, 'low_52w': 520.260009765625, 'pct_from_52w_high': -19.763534363014923, 'pct_from_52w_low': 20.26678977092753}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### AMZN
 - Date: 2026-12-04
@@ -224,7 +224,7 @@
 - Intraday/latest price: 254.52000427246094
 - Intraday vs previous close pct: -1.6461838345045776
 - Technical: {'pct_change_5d': 0.15740955570575643, 'pct_change_20d': -2.1866905074625076, 'high_52w': 287.20001220703125, 'low_52w': 196.0, 'pct_from_52w_high': -11.37883236265762, 'pct_from_52w_low': 29.857145036969857}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
 
 ### AMBA
 - Date: 2026-12-04
@@ -237,4 +237,4 @@
 - Intraday/latest price: 35.470001220703125
 - Intraday vs previous close pct: -7.09795459091519
 - Technical: {'pct_change_5d': 0.6526660933074524, 'pct_change_20d': -35.70780787034924, 'high_52w': 96.36000061035156, 'low_52w': 30.5, 'pct_from_52w_high': -63.19011934824259, 'pct_from_52w_low': 16.295085969518453}
-- Freshness: fresh
+- Freshness: weekend_or_holiday_possible
