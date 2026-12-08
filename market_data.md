@@ -1,6 +1,6 @@
 # Public Market Data
 
-- Generated at: 2026-12-08 12:51:32 CST
+- Generated at: 2026-12-08 16:50:25 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
@@ -14,45 +14,45 @@
 - Freshness: fresh
 
 ### 0050 元大台灣50
-- Price date: 2026-12-07
-- Open: 94.1
-- High: 94.15
-- Low: 91.65
-- Close: 91.65
-- Spread: -4.75
-- Trading volume: 218059945
-- Foreign investor buy/sell: -56982368
-- Investment trust buy/sell: 3100000
+- Price date: 2026-12-08
+- Open: 90.4
+- High: 92.05
+- Low: 90.0
+- Close: 91.3
+- Spread: -0.35
+- Trading volume: 124681365
+- Foreign investor buy/sell: -21569556
+- Investment trust buy/sell: 1600000
 - Margin delta estimated: 1199
-- Technical: {'pct_change_5d': -5.417956656346745, 'pct_change_20d': -5.951770138532575, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -21.330472103004283, 'pct_from_60d_low': 8.525754884547077}
+- Technical: {'pct_change_5d': -6.741573033707871, 'pct_change_20d': -8.425275827482448, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -21.630901287553648, 'pct_from_60d_low': 8.11130846654824}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
 ### 00988A 主動統一台股增長
-- Price date: 2026-12-07
-- Open: 13.0
-- High: 13.04
-- Low: 12.81
-- Close: 12.89
-- Spread: -0.23
-- Trading volume: 16587725
-- Foreign investor buy/sell: 6434200
+- Price date: 2026-12-08
+- Open: 12.55
+- High: 12.75
+- Low: 12.5
+- Close: 12.74
+- Spread: -0.15
+- Trading volume: 8919338
+- Foreign investor buy/sell: 1941000
 - Investment trust buy/sell: 0
 - Margin delta estimated: -126
-- Technical: {'pct_change_5d': 3.451043338683779, 'pct_change_20d': 2.3015873015873156, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -26.761363636363644, 'pct_from_60d_low': 11.024978466838942}
+- Technical: {'pct_change_5d': -0.312989045383405, 'pct_change_20d': -3.3383915022761723, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -27.613636363636374, 'pct_from_60d_low': 9.73298880275626}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
 ### 6005 群益證
-- Price date: 2026-12-07
-- Open: 24.5
+- Price date: 2026-12-08
+- Open: 23.9
 - High: 24.5
-- Low: 23.6
-- Close: 23.7
-- Spread: -0.9
-- Trading volume: 3883107
-- Foreign investor buy/sell: -437582
-- Investment trust buy/sell: 347000
+- Low: 23.7
+- Close: 24.35
+- Spread: 0.65
+- Trading volume: 2102454
+- Foreign investor buy/sell: 191547
+- Investment trust buy/sell: 0
 - Margin delta estimated: -34
-- Technical: {'pct_change_5d': -1.8633540372670732, 'pct_change_20d': -13.974591651542656, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -28.181818181818187, 'pct_from_60d_low': 6.997742663656892}
+- Technical: {'pct_change_5d': -1.814516129032251, 'pct_change_20d': -10.477941176470583, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -26.212121212121207, 'pct_from_60d_low': 9.932279909706555}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
 ## US
@@ -85,15 +85,15 @@
 
 ### ^IXIC
 - Date: 2026-12-07
-- Open: 23920.15625
-- High: 23971.642578125
-- Low: 23720.294921875
-- Close: 23826.03515625
+- Open: 23920.16015625
+- High: 23971.640625
+- Low: 23720.2890625
+- Close: 23826.0390625
 - Previous close: 24186.779296875
-- Pct change: -1.4914930847018892
-- Intraday/latest price: 23826.03515625
-- Intraday vs previous close pct: -1.4914930847018892
-- Technical: {'pct_change_5d': -2.6682877275647443, 'pct_change_20d': -3.065142441580504, 'high_52w': 27722.75, 'low_52w': 20690.25, 'pct_from_52w_high': -14.05601840997015, 'pct_from_52w_low': 15.155859190923259}
+- Pct change: -1.4914769343498668
+- Intraday/latest price: 23826.0390625
+- Intraday vs previous close pct: -1.4914769343498668
+- Technical: {'pct_change_5d': -2.6682717701468017, 'pct_change_20d': -3.0651265492264046, 'high_52w': 27722.75, 'low_52w': 20690.25, 'pct_from_52w_high': -14.056004319557047, 'pct_from_52w_low': 15.155878070588802}
 - Freshness: fresh
 
 ### SOXX
@@ -123,16 +123,16 @@
 - Freshness: fresh
 
 ### ^VIX
-- Date: 2026-12-07
-- Open: 22.239999771118164
-- High: 24.709999084472656
-- Low: 21.329999923706055
-- Close: 23.260000228881836
-- Previous close: 21.670000076293945
-- Pct change: 7.337333396354184
-- Intraday/latest price: 23.260000228881836
-- Intraday vs previous close pct: 7.337333396354184
-- Technical: {'pct_change_5d': 5.919859738648059, 'pct_change_20d': 16.767068974877674, 'high_52w': 40.029998779296875, 'low_52w': 13.380000114440918, 'pct_from_52w_high': -41.89357747142455, 'pct_from_52w_low': 73.84155478278001}
+- Date: 2026-12-08
+- Open: 22.389999389648438
+- High: 22.420000076293945
+- Low: 22.329999923706055
+- Close: 22.329999923706055
+- Previous close: 23.260000228881836
+- Pct change: -3.9982815822202977
+- Intraday/latest price: 22.329999923706055
+- Intraday vs previous close pct: -3.9982815822202977
+- Technical: {'pct_change_5d': 15.939769773317657, 'pct_change_20d': 14.748206445309675, 'high_52w': 40.029998779296875, 'low_52w': 13.380000114440918, 'pct_from_52w_high': -44.216835861471694, 'pct_from_52w_low': 66.8908799156547}
 - Freshness: fresh
 
 ### NVDA
