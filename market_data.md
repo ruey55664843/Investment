@@ -1,6 +1,6 @@
 # Public Market Data
 
-- Generated at: 2026-12-09 09:43:12 CST
+- Generated at: 2026-12-09 13:17:47 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
@@ -85,15 +85,15 @@
 
 ### ^IXIC
 - Date: 2026-12-08
-- Open: 23899.271484375
-- High: 24086.845703125
+- Open: 23899.26953125
+- High: 24086.849609375
 - Low: 23804.599609375
-- Close: 24026.10546875
+- Close: 24026.109375
 - Previous close: 23826.0390625
-- Pct change: 0.8396964586735889
-- Intraday/latest price: 24026.10546875
-- Intraday vs previous close pct: 0.8396964586735889
-- Technical: {'pct_change_5d': -3.120740837696745, 'pct_change_20d': -4.8589408124360745, 'high_52w': 27722.75, 'low_52w': 20690.25, 'pct_from_52w_high': -13.334335631385773, 'pct_from_52w_low': 16.122837900702013}
+- Pct change: 0.8397128535514442
+- Intraday/latest price: 24026.109375
+- Intraday vs previous close pct: 0.8397128535514442
+- Technical: {'pct_change_5d': -3.1207250867209324, 'pct_change_20d': -4.858925344063025, 'high_52w': 27722.75, 'low_52w': 20690.25, 'pct_from_52w_high': -13.33432154097267, 'pct_from_52w_low': 16.122856780367556}
 - Freshness: fresh
 
 ### SOXX
@@ -202,15 +202,15 @@
 
 ### META
 - Date: 2026-12-08
-- Open: 659.5800170898438
-- High: 669.2999267578125
+- Open: 659.969970703125
+- High: 669.2999877929688
 - Low: 655.2000122070312
-- Close: None
+- Close: 660.6199951171875
 - Previous close: 650.5999755859375
-- Pct change: None
-- Intraday/latest price: 660.62
-- Intraday vs previous close pct: 1.540120625586927
-- Technical: {'pct_change_5d': 2.704154210151266, 'pct_change_20d': 6.629509063892902, 'high_52w': 779.8200073242188, 'low_52w': 520.260009765625, 'pct_from_52w_high': -16.570494540358283, 'pct_from_52w_low': 25.052851146300892}
+- Pct change: 1.540119875077739
+- Intraday/latest price: 660.6199951171875
+- Intraday vs previous close pct: 1.540119875077739
+- Technical: {'pct_change_5d': 1.9522547318567396, 'pct_change_20d': 3.0013876774018344, 'high_52w': 779.8200073242188, 'low_52w': 520.260009765625, 'pct_from_52w_high': -15.285580145095267, 'pct_from_52w_low': 26.97881496115646}
 - Freshness: fresh
 
 ### AMZN
@@ -228,13 +228,13 @@
 
 ### AMBA
 - Date: 2026-12-08
-- Open: 31.920000076293945
+- Open: 32.060001373291016
 - High: 32.310001373291016
-- Low: 31.28499984741211
-- Close: None
+- Low: 31.270000457763672
+- Close: 32.15999984741211
 - Previous close: 31.690000534057617
-- Pct change: None
-- Intraday/latest price: 32.16
-- Intraday vs previous close pct: 1.4831159924950654
-- Technical: {'pct_change_5d': -13.082826851870255, 'pct_change_20d': -45.87531862169742, 'high_52w': 96.36000061035156, 'low_52w': 30.5, 'pct_from_52w_high': -67.11290957520679, 'pct_from_52w_low': 3.901641095270869}
+- Pct change: 1.4831155109933825
+- Intraday/latest price: 32.15999984741211
+- Intraday vs previous close pct: 1.4831155109933825
+- Technical: {'pct_change_5d': -15.899585680401207, 'pct_change_20d': -47.826086687449056, 'high_52w': 96.36000061035156, 'low_52w': 30.5, 'pct_from_52w_high': -66.62515603600225, 'pct_from_52w_low': 5.442622450531509}
 - Freshness: fresh
