@@ -1,16 +1,16 @@
 # Public Market Data
 
-- Generated at: 2026-12-10 16:24:55 CST
+- Generated at: 2026-12-11 01:44:42 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
 ## Taiwan
 
 ### Market margin
-- Date: 2026-12-09
-- Today balance: 429200307000
-- Yesterday balance: 429094813000
-- Delta: 105494000
+- Date: 2026-12-10
+- Today balance: 433403430000
+- Yesterday balance: 429200307000
+- Delta: 4203123000
 - Freshness: fresh
 
 ### 0050 元大台灣50
@@ -23,7 +23,7 @@
 - Trading volume: 86152923
 - Foreign investor buy/sell: -18499949
 - Investment trust buy/sell: 1100000
-- Margin delta estimated: 704
+- Margin delta estimated: 1697
 - Technical: {'pct_change_5d': -8.165322580645174, 'pct_change_20d': -9.757305596830124, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -21.80257510729614, 'pct_from_60d_low': 7.874481941977485}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
@@ -37,7 +37,7 @@
 - Trading volume: 14739713
 - Foreign investor buy/sell: 463857
 - Investment trust buy/sell: 0
-- Margin delta estimated: 548
+- Margin delta estimated: 405
 - Technical: {'pct_change_5d': -4.452830188679247, 'pct_change_20d': -4.09090909090909, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -28.068181818181827, 'pct_from_60d_low': 9.04392764857882}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
@@ -51,190 +51,190 @@
 - Trading volume: 2886294
 - Foreign investor buy/sell: 9221
 - Investment trust buy/sell: 0
-- Margin delta estimated: 35
+- Margin delta estimated: 87
 - Technical: {'pct_change_5d': -3.937007874015752, 'pct_change_20d': -10.948905109489049, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -26.060606060606062, 'pct_from_60d_low': 10.158013544018063}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
 ## US
 
 ### SPY
-- Date: 2026-12-09
-- Open: 722.219970703125
-- High: 727.6400146484375
-- Low: 714.5499877929688
-- Close: 724.75
-- Previous close: 724.3599853515625
-- Pct change: 0.05384265507821784
-- Intraday/latest price: 724.75
-- Intraday vs previous close pct: 0.05384265507821784
-- Technical: {'pct_change_5d': -1.9096967803512443, 'pct_change_20d': -3.3563558091199375, 'high_52w': 781.6199951171875, 'low_52w': 629.280029296875, 'pct_from_52w_high': -7.275913547818213, 'pct_from_52w_low': 15.171301528478232}
+- Date: 2026-12-10
+- Open: 717.9600219726562
+- High: 725.5800170898438
+- Low: 708.8800048828125
+- Close: 709.1400146484375
+- Previous close: 724.75
+- Pct change: -2.1538441326750646
+- Intraday/latest price: 709.1400146484375
+- Intraday vs previous close pct: -2.1538441326750646
+- Technical: {'pct_change_5d': -4.063959837251696, 'pct_change_20d': -6.668770228473964, 'high_52w': 781.6199951171875, 'low_52w': 629.280029296875, 'pct_from_52w_high': -9.273045843445082, 'pct_from_52w_low': 12.690691207981587}
 - Freshness: fresh
 
 ### QQQ
-- Date: 2026-12-09
-- Open: 646.6799926757812
-- High: 655.3900146484375
-- Low: 641.4000244140625
-- Close: 653.6900024414062
-- Previous close: 649.72998046875
-- Pct change: 0.6094873396174982
-- Intraday/latest price: 653.6900024414062
-- Intraday vs previous close pct: 0.6094873396174982
-- Technical: {'pct_change_5d': -1.8866519286728, 'pct_change_20d': -3.1225927765839767, 'high_52w': 762.8599853515625, 'low_52w': 555.5999755859375, 'pct_from_52w_high': -14.310618594032753, 'pct_from_52w_low': 17.654793226371666}
+- Date: 2026-12-10
+- Open: 646.8660278320312
+- High: 657.4299926757812
+- Low: 638.6900024414062
+- Close: 639.3300170898438
+- Previous close: 653.6900024414062
+- Pct change: -2.1967576829889923
+- Intraday/latest price: 639.3300170898438
+- Intraday vs previous close pct: -2.1967576829889923
+- Technical: {'pct_change_5d': -4.884247406328113, 'pct_change_20d': -7.394476582738541, 'high_52w': 762.8599853515625, 'low_52w': 555.5999755859375, 'pct_from_52w_high': -16.19300666357408, 'pct_from_52w_low': 15.070202516766539}
 - Freshness: fresh
 
 ### ^IXIC
-- Date: 2026-12-09
-- Open: 23920.439453125
-- High: 24159.4296875
-- Low: 23674.98046875
-- Close: 24063.380859375
-- Previous close: 24026.109375
-- Pct change: 0.15512908808190673
-- Intraday/latest price: 24063.380859375
-- Intraday vs previous close pct: 0.15512908808190673
-- Technical: {'pct_change_5d': -2.5340380687162045, 'pct_change_20d': -3.9994156022510996, 'high_52w': 27722.75, 'low_52w': 20690.25, 'pct_from_52w_high': -13.19987786429918, 'pct_from_52w_low': 16.302997109145622}
+- Date: 2026-12-10
+- Open: 23872.021484375
+- High: 24194.921875
+- Low: 23542.751953125
+- Close: 23559.708984375
+- Previous close: 24063.380859375
+- Pct change: -2.0931051955809132
+- Intraday/latest price: 23559.708984375
+- Intraday vs previous close pct: -2.0931051955809132
+- Technical: {'pct_change_5d': -4.89770956400557, 'pct_change_20d': -7.486320135406254, 'high_52w': 27722.75, 'low_52w': 20690.25, 'pct_from_52w_high': -15.016695730492103, 'pct_from_52w_low': 13.86865303403777}
 - Freshness: fresh
 
 ### SOXX
-- Date: 2026-12-09
-- Open: 130.16000366210938
-- High: 135.8800048828125
-- Low: 130.10000610351562
-- Close: 135.5500030517578
-- Previous close: 130.9499969482422
-- Pct change: 3.5127958844731966
-- Intraday/latest price: 135.5500030517578
-- Intraday vs previous close pct: 3.5127958844731966
-- Technical: {'pct_change_5d': -3.9742139875400206, 'pct_change_20d': -7.5312051039864825, 'high_52w': 218.64999389648438, 'low_52w': 94.80999755859375, 'pct_from_52w_high': -38.005942448856715, 'pct_from_52w_low': 42.97015772834107}
+- Date: 2026-12-10
+- Open: 133.47999572753906
+- High: 137.1999969482422
+- Low: 130.9600067138672
+- Close: 131.61000061035156
+- Previous close: 135.5500030517578
+- Pct change: -2.9066782388059487
+- Intraday/latest price: 131.61000061035156
+- Intraday vs previous close pct: -2.9066782388059487
+- Technical: {'pct_change_5d': -10.651732597651842, 'pct_change_20d': -15.308876589776377, 'high_52w': 218.64999389648438, 'low_52w': 94.80999755859375, 'pct_from_52w_high': -39.80791022904862, 'pct_from_52w_low': 38.81447526566484}
 - Freshness: fresh
 
 ### SMH
-- Date: 2026-12-09
-- Open: 422.17999267578125
-- High: 436.1099853515625
-- Low: 419.8699951171875
-- Close: 435.760009765625
-- Previous close: 422.9100036621094
-- Pct change: 3.03847295931603
-- Intraday/latest price: 435.760009765625
-- Intraday vs previous close pct: 3.03847295931603
-- Technical: {'pct_change_5d': -4.31689497221206, 'pct_change_20d': -9.89806145894252, 'high_52w': 671.8300170898438, 'low_52w': 338.05999755859375, 'pct_from_52w_high': -35.138353648858946, 'pct_from_52w_low': 28.900199051234242}
+- Date: 2026-12-10
+- Open: 428.6400146484375
+- High: 439.19000244140625
+- Low: 420.0
+- Close: 421.1523132324219
+- Previous close: 435.760009765625
+- Pct change: -3.35223430462559
+- Intraday/latest price: 421.1523132324219
+- Intraday vs previous close pct: -3.35223430462559
+- Technical: {'pct_change_5d': -10.234605541922303, 'pct_change_20d': -16.925927029541477, 'high_52w': 671.8300170898438, 'low_52w': 338.05999755859375, 'pct_from_52w_high': -37.31266800838683, 'pct_from_52w_low': 24.579162359908114}
 - Freshness: fresh
 
 ### ^VIX
-- Date: 2026-12-09
-- Open: 22.709999084472656
-- High: 23.329999923706055
-- Low: 20.469999313354492
-- Close: 20.729999542236328
-- Previous close: 21.829999923706055
-- Pct change: -5.038939007394094
-- Intraday/latest price: 20.73
-- Intraday vs previous close pct: -5.038936910446445
-- Technical: {'pct_change_5d': 12.785639220734947, 'pct_change_20d': 18.524870288840646, 'high_52w': 40.029998779296875, 'low_52w': 13.380000114440918, 'pct_from_52w_high': -48.2138391846325, 'pct_from_52w_low': 54.932730679595586}
+- Date: 2026-12-10
+- Open: 21.700000762939453
+- High: 24.6200008392334
+- Low: 19.889999389648438
+- Close: 24.610000610351562
+- Previous close: 20.729999542236328
+- Pct change: 18.716841069918644
+- Intraday/latest price: 24.610000610351562
+- Intraday vs previous close pct: 18.716841069918644
+- Technical: {'pct_change_5d': 33.31528619116717, 'pct_change_20d': 31.604275969468553, 'high_52w': 40.029998779296875, 'low_52w': 13.380000114440918, 'pct_from_52w_high': -38.521105768607676, 'pct_from_52w_low': 83.93124364618056}
 - Freshness: fresh
 
 ### NVDA
-- Date: 2026-12-09
-- Open: 129.9600067138672
-- High: 134.38999938964844
-- Low: 128.75999450683594
-- Close: 132.82000732421875
-- Previous close: 129.86000061035156
-- Pct change: 2.2793829508354735
-- Intraday/latest price: 132.82000732421875
-- Intraday vs previous close pct: 2.2793829508354735
-- Technical: {'pct_change_5d': -12.457153799380116, 'pct_change_20d': -21.357091714004994, 'high_52w': 243.3699951171875, 'low_52w': 124.5, 'pct_from_52w_high': -45.42465793276477, 'pct_from_52w_low': 6.682736806601408}
+- Date: 2026-12-10
+- Open: 130.77000427246094
+- High: 132.8896026611328
+- Low: 126.37999725341797
+- Close: 126.5250015258789
+- Previous close: 132.82000732421875
+- Pct change: -4.739501167902738
+- Intraday/latest price: 126.5250015258789
+- Intraday vs previous close pct: -4.739501167902738
+- Technical: {'pct_change_5d': -15.969319671057935, 'pct_change_20d': -27.17147030596363, 'high_52w': 243.3699951171875, 'low_52w': 124.5, 'pct_from_52w_high': -48.011256907428304, 'pct_from_52w_low': 1.626507249701925}
 - Freshness: fresh
 
 ### TSM
-- Date: 2026-12-09
-- Open: 338.8800048828125
-- High: 342.29998779296875
-- Low: 332.29998779296875
-- Close: 341.42999267578125
-- Previous close: 337.6400146484375
-- Pct change: 1.1224907780228666
-- Intraday/latest price: 341.42999267578125
-- Intraday vs previous close pct: 1.1224907780228666
-- Technical: {'pct_change_5d': -7.873504176661883, 'pct_change_20d': -13.884689463561672, 'high_52w': 487.4700012207031, 'low_52w': 275.0799865722656, 'pct_from_52w_high': -29.958768371225762, 'pct_from_52w_low': 24.120259321768202}
+- Date: 2026-12-10
+- Open: 334.5
+- High: 340.5799865722656
+- Low: 326.0
+- Close: 327.25
+- Previous close: 341.42999267578125
+- Pct change: -4.1531186421710835
+- Intraday/latest price: 327.25
+- Intraday vs previous close pct: -4.1531186421710835
+- Technical: {'pct_change_5d': -12.976994914791806, 'pct_change_20d': -20.82980641881339, 'high_52w': 487.4700012207031, 'low_52w': 275.0799865722656, 'pct_from_52w_high': -32.867663819206626, 'pct_from_52w_low': 18.965397693164743}
 - Freshness: fresh
 
 ### AVGO
-- Date: 2026-12-09
-- Open: 311.55999755859375
-- High: 318.04998779296875
-- Low: 306.69000244140625
-- Close: 316.3699951171875
-- Previous close: 312.0400085449219
-- Pct change: 1.3876382687133093
-- Intraday/latest price: 316.3699951171875
-- Intraday vs previous close pct: 1.3876382687133093
-- Technical: {'pct_change_5d': -7.048416754864828, 'pct_change_20d': -4.702095111920301, 'high_52w': 495.0, 'low_52w': 278.0, 'pct_from_52w_high': -36.08686967329545, 'pct_from_52w_low': 13.802156516973918}
+- Date: 2026-12-10
+- Open: 323.9599914550781
+- High: 345.70001220703125
+- Low: 323.5
+- Close: 325.94000244140625
+- Previous close: 316.3699951171875
+- Pct change: 3.024941515289359
+- Intraday/latest price: 325.94000244140625
+- Intraday vs previous close pct: 3.024941515289359
+- Technical: {'pct_change_5d': -5.272025354212085, 'pct_change_20d': -5.584844073669693, 'high_52w': 495.0, 'low_52w': 278.0, 'pct_from_52w_high': -34.15353486032197, 'pct_from_52w_low': 17.24460519475044}
 - Freshness: fresh
 
 ### MSFT
-- Date: 2026-12-09
-- Open: 465.75
-- High: 470.8800048828125
-- Low: 453.54998779296875
-- Close: 457.8900146484375
-- Previous close: 476.8800048828125
-- Pct change: -3.9821317815666335
-- Intraday/latest price: 457.8900146484375
-- Intraday vs previous close pct: -3.9821317815666335
-- Technical: {'pct_change_5d': -3.91362604651615, 'pct_change_20d': -14.117706183410217, 'high_52w': 559.1500244140625, 'low_52w': 349.20001220703125, 'pct_from_52w_high': -18.109631645234415, 'pct_from_52w_low': 31.12542916435148}
+- Date: 2026-12-10
+- Open: 453.4129943847656
+- High: 463.3599853515625
+- Low: 446.0
+- Close: 446.3550109863281
+- Previous close: 457.8900146484375
+- Pct change: -2.5191647105398896
+- Intraday/latest price: 446.3550109863281
+- Intraday vs previous close pct: -2.5191647105398896
+- Technical: {'pct_change_5d': -4.443273536448489, 'pct_change_20d': -14.348625716398578, 'high_52w': 559.1500244140625, 'low_52w': 349.20001220703125, 'pct_from_52w_high': -20.172584906158797, 'pct_from_52w_low': 27.82216362629917}
 - Freshness: fresh
 
 ### GOOGL
-- Date: 2026-12-09
-- Open: 284.42999267578125
-- High: 285.1199951171875
-- Low: 278.3599853515625
-- Close: 282.5400085449219
-- Previous close: 284.54998779296875
-- Pct change: -0.7063712297570968
-- Intraday/latest price: 282.5400085449219
-- Intraday vs previous close pct: -0.7063712297570968
-- Technical: {'pct_change_5d': -3.1169619674571214, 'pct_change_20d': -1.6841799205425834, 'high_52w': 408.6099853515625, 'low_52w': 262.7300109863281, 'pct_from_52w_high': -30.853376404438993, 'pct_from_52w_low': 7.5400588932432955}
+- Date: 2026-12-10
+- Open: 279.42498779296875
+- High: 282.2900085449219
+- Low: 272.77020263671875
+- Close: 273.43499755859375
+- Previous close: 282.5400085449219
+- Pct change: -3.2225563498843313
+- Intraday/latest price: 273.43499755859375
+- Intraday vs previous close pct: -3.2225563498843313
+- Technical: {'pct_change_5d': -6.2647816090655395, 'pct_change_20d': -6.820587430855774, 'high_52w': 408.6099853515625, 'low_52w': 262.7300109863281, 'pct_from_52w_high': -33.08166531384836, 'pct_from_52w_low': 4.07451989670975}
 - Freshness: fresh
 
 ### META
-- Date: 2026-12-09
-- Open: 661.9500122070312
-- High: 662.75
-- Low: 639.75
-- Close: 651.1699829101562
-- Previous close: 660.6199951171875
-- Pct change: -1.4304762612210808
-- Intraday/latest price: 651.1699829101562
-- Intraday vs previous close pct: -1.4304762612210808
-- Technical: {'pct_change_5d': 0.7535192958641135, 'pct_change_20d': 1.5248083129387968, 'high_52w': 779.8200073242188, 'low_52w': 520.260009765625, 'pct_from_52w_high': -16.497399810950842, 'pct_from_52w_low': 25.162413156357278}
+- Date: 2026-12-10
+- Open: 656.77001953125
+- High: 673.4199829101562
+- Low: 647.5
+- Close: 649.35498046875
+- Previous close: 651.1699829101562
+- Pct change: -0.27872943916960047
+- Intraday/latest price: 649.35498046875
+- Intraday vs previous close pct: -0.27872943916960047
+- Technical: {'pct_change_5d': 3.4812146998713267, 'pct_change_20d': 3.2738458097677947, 'high_52w': 779.8200073242188, 'low_52w': 520.260009765625, 'pct_from_52w_high': -16.730146140149817, 'pct_from_52w_low': 24.813548664115427}
 - Freshness: fresh
 
 ### AMZN
-- Date: 2026-12-09
-- Open: 259.6700134277344
-- High: 260.79998779296875
-- Low: 254.08999633789062
-- Close: 257.54998779296875
-- Previous close: 259.42999267578125
-- Pct change: -0.7246675156646232
-- Intraday/latest price: 257.54998779296875
-- Intraday vs previous close pct: -0.7246675156646232
-- Technical: {'pct_change_5d': -1.8745050500446614, 'pct_change_20d': -4.917490886525123, 'high_52w': 287.20001220703125, 'low_52w': 196.0, 'pct_from_52w_high': -10.323824217907395, 'pct_from_52w_low': 31.403054996412628}
+- Date: 2026-12-10
+- Open: 254.77999877929688
+- High: 258.5299987792969
+- Low: 251.2100067138672
+- Close: 252.1300048828125
+- Previous close: 257.54998779296875
+- Pct change: -2.1044392028910064
+- Intraday/latest price: 252.1300048828125
+- Intraday vs previous close pct: -2.1044392028910064
+- Technical: {'pct_change_5d': -2.5697480206559153, 'pct_change_20d': -5.274827304591834, 'high_52w': 287.20001220703125, 'low_52w': 196.0, 'pct_from_52w_high': -12.211004816719207, 'pct_from_52w_low': 28.637757593271672}
 - Freshness: fresh
 
 ### AMBA
-- Date: 2026-12-09
-- Open: 31.860000610351562
-- High: 32.77000045776367
-- Low: 31.309999465942383
-- Close: 31.940000534057617
-- Previous close: 32.15999984741211
-- Pct change: -0.6840774701440067
-- Intraday/latest price: 31.940000534057617
-- Intraday vs previous close pct: -0.6840774701440067
-- Technical: {'pct_change_5d': -15.435530455514435, 'pct_change_20d': -47.08416134677772, 'high_52w': 96.36000061035156, 'low_52w': 30.5, 'pct_from_52w_high': -66.8534658242557, 'pct_from_52w_low': 4.721313226418422}
+- Date: 2026-12-10
+- Open: 31.3700008392334
+- High: 32.6239013671875
+- Low: 31.149999618530273
+- Close: 31.450000762939453
+- Previous close: 31.940000534057617
+- Pct change: -1.5341257449124845
+- Intraday/latest price: 31.450000762939453
+- Intraday vs previous close pct: -1.5341257449124845
+- Technical: {'pct_change_5d': -17.6270285187085, 'pct_change_20d': -49.67194764250311, 'high_52w': 96.36000061035156, 'low_52w': 30.5, 'pct_from_52w_high': -67.36197533859199, 'pct_from_52w_low': 3.1147565998014937}
 - Freshness: fresh
