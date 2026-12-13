@@ -1,20 +1,20 @@
 {
   "schema_version": "market-data-v2",
-  "generated_at": "2026-12-12 16:52:59 CST",
+  "generated_at": "2026-12-13 08:41:20 CST",
   "generated_timezone": "Asia/Taipei",
   "market_mode": "full",
   "privacy_note": "This file contains market data only. No personal holdings, cash, target allocation, or buy/sell recommendations are included.",
   "taiwan": {
     "source": "FinMind",
     "mode": "tw_intraday_or_latest_available",
-    "lookback_start": "2026-09-13",
-    "lookback_end": "2026-12-12",
+    "lookback_start": "2026-09-14",
+    "lookback_end": "2026-12-13",
     "market_margin": {
       "date": "2026-12-11",
       "today_balance": 423824097000,
       "yesterday_balance": 433403430000,
       "delta": -9579333000,
-      "freshness": "fresh"
+      "freshness": "weekend_or_holiday_possible"
     },
     "stocks": {
       "0050": {
@@ -43,9 +43,9 @@
           "pct_from_60d_low": 2.013025458851403
         },
         "freshness": {
-          "price": "fresh",
-          "institutional": "fresh",
-          "margin": "fresh"
+          "price": "weekend_or_holiday_possible",
+          "institutional": "weekend_or_holiday_possible",
+          "margin": "weekend_or_holiday_possible"
         }
       },
       "00988A": {
@@ -74,9 +74,9 @@
           "pct_from_60d_low": 3.531438415159349
         },
         "freshness": {
-          "price": "fresh",
-          "institutional": "fresh",
-          "margin": "fresh"
+          "price": "weekend_or_holiday_possible",
+          "institutional": "weekend_or_holiday_possible",
+          "margin": "weekend_or_holiday_possible"
         }
       },
       "6005": {
@@ -105,9 +105,9 @@
           "pct_from_60d_low": 5.643340857787815
         },
         "freshness": {
-          "price": "fresh",
-          "institutional": "fresh",
-          "margin": "fresh"
+          "price": "weekend_or_holiday_possible",
+          "institutional": "weekend_or_holiday_possible",
+          "margin": "weekend_or_holiday_possible"
         }
       }
     }
@@ -135,7 +135,7 @@
           "pct_from_52w_high": -9.76561725220446,
           "pct_from_52w_low": 12.07887509403378
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       },
       "QQQ": {
         "date": "2026-12-11",
@@ -156,7 +156,7 @@
           "pct_from_52w_high": -16.030461732894096,
           "pct_from_52w_low": 15.293382914329978
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       },
       "^IXIC": {
         "date": "2026-12-11",
@@ -177,7 +177,7 @@
           "pct_from_52w_high": -14.914786817685833,
           "pct_from_52w_low": 14.00520021507714
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       },
       "SOXX": {
         "date": "2026-12-11",
@@ -198,7 +198,7 @@
           "pct_from_52w_high": -38.82917734572572,
           "pct_from_52w_low": 41.071620550713384
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       },
       "SMH": {
         "date": "2026-12-11",
@@ -219,7 +219,7 @@
           "pct_from_52w_high": -36.43779112028122,
           "pct_from_52w_low": 26.3178139570573
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       },
       "^VIX": {
         "date": "2026-12-11",
@@ -240,7 +240,7 @@
           "pct_from_52w_high": -41.91855930801408,
           "pct_from_52w_low": 73.76681465724711
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       },
       "NVDA": {
         "date": "2026-12-11",
@@ -261,7 +261,7 @@
           "pct_from_52w_high": -47.59830655463973,
           "pct_from_52w_low": 2.94640103875059
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       },
       "TSM": {
         "date": "2026-12-11",
@@ -282,7 +282,7 @@
           "pct_from_52w_high": -32.10453968615482,
           "pct_from_52w_low": 20.31773206945202
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       },
       "AVGO": {
         "date": "2026-12-11",
@@ -303,7 +303,7 @@
           "pct_from_52w_high": -29.13131559738005,
           "pct_from_52w_low": 26.187045968693788
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       },
       "MSFT": {
         "date": "2026-12-11",
@@ -324,7 +324,7 @@
           "pct_from_52w_high": -21.32522856936394,
           "pct_from_52w_low": 25.976514399804373
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       },
       "GOOGL": {
         "date": "2026-12-11",
@@ -345,7 +345,7 @@
           "pct_from_52w_high": -34.20376012783909,
           "pct_from_52w_low": 2.587094512844823
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       },
       "META": {
         "date": "2026-12-11",
@@ -366,7 +366,7 @@
           "pct_from_52w_high": -11.859144366669272,
           "pct_from_52w_low": 32.11471455688333
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       },
       "AMZN": {
         "date": "2026-12-11",
@@ -387,7 +387,7 @@
           "pct_from_52w_high": -12.120477485317672,
           "pct_from_52w_low": 28.770407851861446
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       },
       "AMBA": {
         "date": "2026-12-11",
@@ -408,7 +408,7 @@
           "pct_from_52w_high": -67.84973085719525,
           "pct_from_52w_low": 1.573768990938773
         },
-        "freshness": "fresh"
+        "freshness": "weekend_or_holiday_possible"
       }
     }
   }
