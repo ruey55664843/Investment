@@ -1,16 +1,16 @@
 # Public Market Data
 
-- Generated at: 2026-12-17 17:17:38 CST
+- Generated at: 2026-12-17 21:33:29 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
 ## Taiwan
 
 ### Market margin
-- Date: 2026-12-16
-- Today balance: 419647247000
-- Yesterday balance: 418046497000
-- Delta: 1600750000
+- Date: 2026-12-17
+- Today balance: 424526530000
+- Yesterday balance: 419647247000
+- Delta: 4879283000
 - Freshness: fresh
 
 ### 0050 元大台灣50
@@ -23,7 +23,7 @@
 - Trading volume: 126605268
 - Foreign investor buy/sell: 8559981
 - Investment trust buy/sell: 2760000
-- Margin delta estimated: 3559
+- Margin delta estimated: -293
 - Technical: {'pct_change_5d': -1.2623490669593784, 'pct_change_20d': -0.27716186252771946, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -22.789699570815447, 'pct_from_60d_low': 6.512729425695674}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
@@ -37,7 +37,7 @@
 - Trading volume: 8589743
 - Foreign investor buy/sell: -379500
 - Investment trust buy/sell: 0
-- Margin delta estimated: -258
+- Margin delta estimated: -85
 - Technical: {'pct_change_5d': 1.7377567140600458, 'pct_change_20d': 4.038772213247177, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -26.81818181818182, 'pct_from_60d_low': 10.938845822566767}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
@@ -51,7 +51,7 @@
 - Trading volume: 3075636
 - Foreign investor buy/sell: 79754
 - Investment trust buy/sell: -24000
-- Margin delta estimated: -27
+- Margin delta estimated: -26
 - Technical: {'pct_change_5d': -3.0737704918032738, 'pct_change_20d': -3.271983640081799, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -28.333333333333332, 'pct_from_60d_low': 6.772009029345383}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
@@ -126,13 +126,13 @@
 - Date: 2026-12-17
 - Open: 22.760000228881836
 - High: 22.760000228881836
-- Low: 22.360000610351562
-- Close: 22.3700008392334
+- Low: 21.829999923706055
+- Close: 21.979999542236328
 - Previous close: 23.770000457763672
-- Pct change: -5.88977531160716
-- Intraday/latest price: 22.3700008392334
-- Intraday vs previous close pct: -5.88977531160716
-- Technical: {'pct_change_5d': -14.715969387599282, 'pct_change_20d': -21.343177147817705, 'high_52w': 40.029998779296875, 'low_52w': 13.380000114440918, 'pct_from_52w_high': -44.116908515113565, 'pct_from_52w_low': 67.18984041778633}
+- Pct change: -7.530504337633282
+- Intraday/latest price: 21.979999542236328
+- Intraday vs previous close pct: -7.530504337633282
+- Technical: {'pct_change_5d': -16.202821479872785, 'pct_change_20d': -22.714489699412187, 'high_52w': 40.029998779296875, 'low_52w': 13.380000114440918, 'pct_from_52w_high': -45.091181082912826, 'pct_from_52w_low': 64.27503254288844}
 - Freshness: fresh
 
 ### NVDA
