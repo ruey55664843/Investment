@@ -1,6 +1,6 @@
 {
   "schema_version": "market-data-v2",
-  "generated_at": "2026-12-17 06:56:31 CST",
+  "generated_at": "2026-12-17 08:29:22 CST",
   "generated_timezone": "Asia/Taipei",
   "market_mode": "full",
   "privacy_note": "This file contains market data only. No personal holdings, cash, target allocation, or buy/sell recommendations are included.",
@@ -350,7 +350,7 @@
       "META": {
         "date": "2026-12-16",
         "open": 668.9000244140625,
-        "high": 681.3099975585938,
+        "high": 681.27001953125,
         "low": 661.551025390625,
         "close": 677.9099731445312,
         "previous_close": 657.719970703125,
@@ -371,7 +371,7 @@
       "AMZN": {
         "date": "2026-12-16",
         "open": 249.71499633789062,
-        "high": 250.8800048828125,
+        "high": 251.00999450683594,
         "low": 245.55999755859375,
         "close": 250.2899932861328,
         "previous_close": 250.8699951171875,
