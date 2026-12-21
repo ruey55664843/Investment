@@ -1,6 +1,6 @@
 # Public Market Data
 
-- Generated at: 2026-12-21 09:23:53 CST
+- Generated at: 2026-12-21 15:27:46 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
@@ -14,46 +14,46 @@
 - Freshness: weekend_or_holiday_possible
 
 ### 0050 元大台灣50
-- Price date: 2026-12-18
-- Open: 92.65
-- High: 92.7
-- Low: 89.5
-- Close: 90.0
-- Spread: 0.05
-- Trading volume: 153891949
+- Price date: 2026-12-21
+- Open: 91.5
+- High: 93.25
+- Low: 91.15
+- Close: 93.15
+- Spread: 3.15
+- Trading volume: 137785525
 - Foreign investor buy/sell: 10233925
 - Investment trust buy/sell: 1870000
 - Margin delta estimated: -3455
-- Technical: {'pct_change_5d': 4.468949506674402, 'pct_change_20d': 6.571936056838368, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -22.746781115879834, 'pct_from_60d_low': 6.571936056838368}
-- Freshness: {'price': 'weekend_or_holiday_possible', 'institutional': 'weekend_or_holiday_possible', 'margin': 'weekend_or_holiday_possible'}
+- Technical: {'pct_change_5d': 7.007466973004028, 'pct_change_20d': 7.068965517241388, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -20.04291845493562, 'pct_from_60d_low': 10.301953818827702}
+- Freshness: {'price': 'fresh', 'institutional': 'weekend_or_holiday_possible', 'margin': 'weekend_or_holiday_possible'}
 
 ### 00988A 主動統一台股增長
-- Price date: 2026-12-18
-- Open: 13.23
-- High: 13.25
-- Low: 12.95
-- Close: 12.97
-- Spread: 0.09
-- Trading volume: 14254603
+- Price date: 2026-12-21
+- Open: 13.52
+- High: 13.72
+- Low: 13.48
+- Close: 13.72
+- Spread: 0.75
+- Trading volume: 20300393
 - Foreign investor buy/sell: 6030500
 - Investment trust buy/sell: 0
 - Margin delta estimated: -3362
-- Technical: {'pct_change_5d': 7.903494176372727, 'pct_change_20d': 11.426116838487976, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -26.30681818181818, 'pct_from_60d_low': 11.714039621016381}
-- Freshness: {'price': 'weekend_or_holiday_possible', 'institutional': 'weekend_or_holiday_possible', 'margin': 'weekend_or_holiday_possible'}
+- Technical: {'pct_change_5d': 12.091503267973858, 'pct_change_20d': 16.76595744680851, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -22.045454545454547, 'pct_from_60d_low': 18.173987941429814}
+- Freshness: {'price': 'fresh', 'institutional': 'weekend_or_holiday_possible', 'margin': 'weekend_or_holiday_possible'}
 
 ### 6005 群益證
-- Price date: 2026-12-18
-- Open: 24.15
-- High: 24.25
-- Low: 23.45
-- Close: 23.65
-- Spread: 0.0
-- Trading volume: 4233922
+- Price date: 2026-12-21
+- Open: 23.9
+- High: 24.2
+- Low: 23.8
+- Close: 24.15
+- Spread: 0.5
+- Trading volume: 2619698
 - Foreign investor buy/sell: -190440
 - Investment trust buy/sell: 6581
 - Margin delta estimated: 19
-- Technical: {'pct_change_5d': 1.0683760683760646, 'pct_change_20d': 6.772009029345383, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -28.333333333333332, 'pct_from_60d_low': 6.772009029345383}
-- Freshness: {'price': 'weekend_or_holiday_possible', 'institutional': 'weekend_or_holiday_possible', 'margin': 'weekend_or_holiday_possible'}
+- Technical: {'pct_change_5d': 5.000000000000004, 'pct_change_20d': 5.689277899343526, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -26.81818181818182, 'pct_from_60d_low': 9.029345372460496}
+- Freshness: {'price': 'fresh', 'institutional': 'weekend_or_holiday_possible', 'margin': 'weekend_or_holiday_possible'}
 
 ## US
 
