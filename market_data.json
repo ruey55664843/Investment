@@ -1,20 +1,20 @@
 {
   "schema_version": "market-data-v2",
-  "generated_at": "2026-12-21 18:06:40 CST",
+  "generated_at": "2026-12-22 01:00:57 CST",
   "generated_timezone": "Asia/Taipei",
   "market_mode": "full",
   "privacy_note": "This file contains market data only. No personal holdings, cash, target allocation, or buy/sell recommendations are included.",
   "taiwan": {
     "source": "FinMind",
     "mode": "tw_intraday_or_latest_available",
-    "lookback_start": "2026-09-22",
-    "lookback_end": "2026-12-21",
+    "lookback_start": "2026-09-23",
+    "lookback_end": "2026-12-22",
     "market_margin": {
-      "date": "2026-12-18",
-      "today_balance": 421964389000,
-      "yesterday_balance": 424526530000,
-      "delta": -2562141000,
-      "freshness": "weekend_or_holiday_possible"
+      "date": "2026-12-21",
+      "today_balance": 424005710000,
+      "yesterday_balance": 421972224000,
+      "delta": 2033486000,
+      "freshness": "fresh"
     },
     "stocks": {
       "0050": {
@@ -31,9 +31,9 @@
         "investment_trust_buy_sell": 2200000,
         "dealer_self_buy_sell": 17290056,
         "dealer_hedging_buy_sell": 30589762,
-        "margin_date": "2026-12-18",
-        "margin_today_balance": 52406,
-        "margin_delta_estimated": -3455,
+        "margin_date": "2026-12-21",
+        "margin_today_balance": 49660,
+        "margin_delta_estimated": -2699,
         "technical": {
           "pct_change_5d": 7.007466973004028,
           "pct_change_20d": 7.068965517241388,
@@ -45,7 +45,7 @@
         "freshness": {
           "price": "fresh",
           "institutional": "fresh",
-          "margin": "weekend_or_holiday_possible"
+          "margin": "fresh"
         }
       },
       "00988A": {
@@ -62,9 +62,9 @@
         "investment_trust_buy_sell": 600000,
         "dealer_self_buy_sell": 972000,
         "dealer_hedging_buy_sell": -552000,
-        "margin_date": "2026-12-18",
-        "margin_today_balance": 18009,
-        "margin_delta_estimated": -3362,
+        "margin_date": "2026-12-21",
+        "margin_today_balance": 18518,
+        "margin_delta_estimated": 509,
         "technical": {
           "pct_change_5d": 12.091503267973858,
           "pct_change_20d": 16.76595744680851,
@@ -76,7 +76,7 @@
         "freshness": {
           "price": "fresh",
           "institutional": "fresh",
-          "margin": "weekend_or_holiday_possible"
+          "margin": "fresh"
         }
       },
       "6005": {
@@ -93,9 +93,9 @@
         "investment_trust_buy_sell": 11000,
         "dealer_self_buy_sell": 0,
         "dealer_hedging_buy_sell": 0,
-        "margin_date": "2026-12-18",
-        "margin_today_balance": 4376,
-        "margin_delta_estimated": 19,
+        "margin_date": "2026-12-21",
+        "margin_today_balance": 4363,
+        "margin_delta_estimated": -13,
         "technical": {
           "pct_change_5d": 5.000000000000004,
           "pct_change_20d": 5.689277899343526,
@@ -107,7 +107,7 @@
         "freshness": {
           "price": "fresh",
           "institutional": "fresh",
-          "margin": "weekend_or_holiday_possible"
+          "margin": "fresh"
         }
       }
     }
@@ -117,298 +117,298 @@
     "mode": "us_intraday_or_latest_available",
     "tickers": {
       "SPY": {
-        "date": "2026-12-18",
-        "open": 716.969970703125,
-        "high": 728.4500122070312,
-        "low": 714.6900024414062,
-        "close": 727.3900146484375,
-        "previous_close": 719.1400146484375,
-        "pct_change": 1.1472035809373171,
-        "volume": 101620700.0,
-        "intraday_or_latest_price": 727.3900146484375,
-        "intraday_vs_previous_close_pct": 1.1472035809373171,
+        "date": "2026-12-21",
+        "open": 731.3400268554688,
+        "high": 733.4450073242188,
+        "low": 728.7100219726562,
+        "close": 729.239990234375,
+        "previous_close": 727.3900146484375,
+        "pct_change": 0.2543306271301615,
+        "volume": 18125139.0,
+        "intraday_or_latest_price": 729.239990234375,
+        "intraday_vs_previous_close_pct": 0.2543306271301615,
         "technical": {
-          "pct_change_5d": 3.133468120858085,
-          "pct_change_20d": 1.6092334655490426,
+          "pct_change_5d": 4.5610309124433535,
+          "pct_change_20d": 5.716065701473405,
           "high_52w": 781.6199951171875,
           "low_52w": 629.280029296875,
-          "pct_from_52w_high": -6.938151634749234,
-          "pct_from_52w_low": 15.590830915321675
+          "pct_from_52w_high": -6.7014668521829694,
+          "pct_from_52w_low": 15.88481380049358
         },
-        "freshness": "weekend_or_holiday_possible"
+        "freshness": "fresh"
       },
       "QQQ": {
-        "date": "2026-12-18",
-        "open": 664.8800048828125,
-        "high": 678.0,
-        "low": 663.3300170898438,
-        "close": 677.9000244140625,
-        "previous_close": 667.3900146484375,
-        "pct_change": 1.5747927800749961,
-        "volume": 64045000.0,
-        "intraday_or_latest_price": 677.9000244140625,
-        "intraday_vs_previous_close_pct": 1.5747927800749961,
+        "date": "2026-12-21",
+        "open": 679.9650268554688,
+        "high": 681.6038818359375,
+        "low": 672.9299926757812,
+        "close": 674.4099731445312,
+        "previous_close": 677.9000244140625,
+        "pct_change": -0.5148327399084884,
+        "volume": 19474437.0,
+        "intraday_or_latest_price": 674.4099731445312,
+        "intraday_vs_previous_close_pct": -0.5148327399084884,
         "technical": {
-          "pct_change_5d": 5.82762487519175,
-          "pct_change_20d": 5.094265085275973,
+          "pct_change_5d": 6.744220667114842,
+          "pct_change_20d": 10.840654057716815,
           "high_52w": 762.8599853515625,
           "low_52w": 555.5999755859375,
-          "pct_from_52w_high": -11.137032033256588,
-          "pct_from_52w_low": 22.012248776495525
+          "pct_from_52w_high": -11.594527686003776,
+          "pct_from_52w_low": 21.38408977309554
         },
-        "freshness": "weekend_or_holiday_possible"
+        "freshness": "fresh"
       },
       "^IXIC": {
-        "date": "2026-12-18",
-        "open": 24399.76953125,
-        "high": 24897.029296875,
-        "low": 24312.740234375,
-        "close": 24888.1796875,
-        "previous_close": 24420.1796875,
-        "pct_change": 1.916447814835509,
-        "volume": 13357710000.0,
-        "intraday_or_latest_price": 24888.1796875,
-        "intraday_vs_previous_close_pct": 1.916447814835509,
+        "date": "2026-12-21",
+        "open": 25069.09765625,
+        "high": 25174.376953125,
+        "low": 24891.294921875,
+        "close": 24912.306640625,
+        "previous_close": 24888.1796875,
+        "pct_change": 0.09694141326501704,
+        "volume": 4056210000.0,
+        "intraday_or_latest_price": 24912.306640625,
+        "intraday_vs_previous_close_pct": 0.09694141326501704,
         "technical": {
-          "pct_change_5d": 5.512213427201851,
-          "pct_change_20d": 4.225353034274892,
+          "pct_change_5d": 6.87963378827694,
+          "pct_change_20d": 10.145032787641185,
           "high_52w": 27722.75,
           "low_52w": 20690.25,
-          "pct_from_52w_high": -10.224708272087002,
-          "pct_from_52w_low": 20.289410169040977
+          "pct_from_52w_high": -10.137678835523168,
+          "pct_from_52w_low": 20.406020423267
         },
-        "freshness": "weekend_or_holiday_possible"
+        "freshness": "fresh"
       },
       "SOXX": {
-        "date": "2026-12-18",
-        "open": 145.72999572753906,
-        "high": 148.7899932861328,
-        "low": 143.1999969482422,
-        "close": 148.74000549316406,
-        "previous_close": 148.77999877929688,
-        "pct_change": -0.026880821656771747,
-        "volume": 37949600.0,
-        "intraday_or_latest_price": 148.74000549316406,
-        "intraday_vs_previous_close_pct": -0.026880821656771747,
+        "date": "2026-12-21",
+        "open": 147.97999572753906,
+        "high": 148.4199981689453,
+        "low": 144.10000610351562,
+        "close": 145.22000122070312,
+        "previous_close": 148.74000549316406,
+        "pct_change": -2.36654843516374,
+        "volume": 29075836.0,
+        "intraday_or_latest_price": 145.22000122070312,
+        "intraday_vs_previous_close_pct": -2.36654843516374,
         "technical": {
-          "pct_change_5d": 11.207480742552578,
-          "pct_change_20d": 7.821680887002991,
+          "pct_change_5d": 12.260359102906815,
+          "pct_change_20d": 17.682333407628214,
           "high_52w": 218.64999389648438,
-          "low_52w": 98.16666412353516,
-          "pct_from_52w_high": -31.97346917668694,
-          "pct_from_52w_low": 51.51783634614115
+          "low_52w": 100.37000274658203,
+          "pct_from_52w_high": -33.58334997738224,
+          "pct_from_52w_low": 44.684663990056926
         },
-        "freshness": "weekend_or_holiday_possible"
+        "freshness": "fresh"
       },
       "SMH": {
-        "date": "2026-12-18",
-        "open": 461.0899963378906,
-        "high": 471.0899963378906,
-        "low": 453.9200134277344,
-        "close": 470.6099853515625,
-        "previous_close": 468.2799987792969,
-        "pct_change": 0.49756269290581745,
-        "volume": 9918900.0,
-        "intraday_or_latest_price": 470.6099853515625,
-        "intraday_vs_previous_close_pct": 0.49756269290581745,
+        "date": "2026-12-21",
+        "open": 469.1199951171875,
+        "high": 470.44000244140625,
+        "low": 457.7850036621094,
+        "close": 460.6099853515625,
+        "previous_close": 470.6099853515625,
+        "pct_change": -2.124901789436029,
+        "volume": 4603514.0,
+        "intraday_or_latest_price": 460.6099853515625,
+        "intraday_vs_previous_close_pct": -2.124901789436029,
         "technical": {
-          "pct_change_5d": 10.205368872641941,
-          "pct_change_20d": 5.168940242548858,
+          "pct_change_5d": 11.022459489622062,
+          "pct_change_20d": 15.13522675660679,
           "high_52w": 671.8300170898438,
-          "low_52w": 350.30999755859375,
-          "pct_from_52w_high": -29.951033240506742,
-          "pct_from_52w_low": 34.34100900099119
+          "low_52w": 357.7699890136719,
+          "pct_from_52w_high": -31.439504988660673,
+          "pct_from_52w_low": 28.744724123286012
         },
-        "freshness": "weekend_or_holiday_possible"
+        "freshness": "fresh"
       },
       "^VIX": {
         "date": "2026-12-21",
         "open": 17.739999771118164,
         "high": 17.850000381469727,
-        "low": 17.65999984741211,
-        "close": 17.809999465942383,
+        "low": 17.049999237060547,
+        "close": 17.700000762939453,
         "previous_close": 17.389999389648438,
-        "pct_change": 2.4151816620761712,
+        "pct_change": 1.782641657109818,
         "volume": 0.0,
-        "intraday_or_latest_price": 17.809999465942383,
-        "intraday_vs_previous_close_pct": 2.4151816620761712,
+        "intraday_or_latest_price": 17.700000762939453,
+        "intraday_vs_previous_close_pct": 1.782641657109818,
         "technical": {
-          "pct_change_5d": -27.631048255841705,
-          "pct_change_20d": -33.09542109520356,
+          "pct_change_5d": -28.07801574984763,
+          "pct_change_20d": -33.50863935040665,
           "high_52w": 40.029998779296875,
           "low_52w": 13.380000114440918,
-          "pct_from_52w_high": -55.50836870084157,
-          "pct_from_52w_low": 33.10911295673462
+          "pct_from_52w_high": -55.78315937373017,
+          "pct_from_52w_low": 32.28700008631537
         },
         "freshness": "fresh"
       },
       "NVDA": {
-        "date": "2026-12-18",
-        "open": 137.69000244140625,
-        "high": 141.72000122070312,
-        "low": 134.57000732421875,
-        "close": 141.22000122070312,
-        "previous_close": 137.77000427246094,
-        "pct_change": 2.5041713299357227,
-        "volume": 377201600.0,
-        "intraday_or_latest_price": 141.22000122070312,
-        "intraday_vs_previous_close_pct": 2.5041713299357227,
+        "date": "2026-12-21",
+        "open": 145.00999450683594,
+        "high": 145.92999267578125,
+        "low": 140.67999267578125,
+        "close": 141.55999755859375,
+        "previous_close": 141.22000122070312,
+        "pct_change": 0.24075650400205983,
+        "volume": 125666833.0,
+        "intraday_or_latest_price": 141.55999755859375,
+        "intraday_vs_previous_close_pct": 0.24075650400205983,
         "technical": {
-          "pct_change_5d": 10.734731100482598,
-          "pct_change_20d": -3.2607169791401547,
+          "pct_change_5d": 14.512210332811804,
+          "pct_change_20d": 12.769854963099569,
           "high_52w": 243.3699951171875,
           "low_52w": 118.25,
-          "pct_from_52w_high": -41.97312567118109,
-          "pct_from_52w_low": 19.424948178184454
+          "pct_from_52w_high": -41.83342219716535,
+          "pct_from_52w_low": 19.712471508324512
         },
-        "freshness": "weekend_or_holiday_possible"
+        "freshness": "fresh"
       },
       "TSM": {
-        "date": "2026-12-18",
-        "open": 352.739990234375,
-        "high": 357.80999755859375,
-        "low": 348.32000732421875,
-        "close": 355.05999755859375,
-        "previous_close": 357.07000732421875,
-        "pct_change": -0.5629175580126322,
-        "volume": 13138500.0,
-        "intraday_or_latest_price": 355.05999755859375,
-        "intraday_vs_previous_close_pct": -0.5629175580126322,
+        "date": "2026-12-21",
+        "open": 361.1099853515625,
+        "high": 363.1400146484375,
+        "low": 353.8399963378906,
+        "close": 355.07000732421875,
+        "previous_close": 355.05999755859375,
+        "pct_change": 0.0028191758276951973,
+        "volume": 5427781.0,
+        "intraday_or_latest_price": 355.07000732421875,
+        "intraday_vs_previous_close_pct": 0.0028191758276951973,
         "technical": {
-          "pct_change_5d": 7.278604178336545,
-          "pct_change_20d": 0.8435346790861109,
+          "pct_change_5d": 9.860765443527475,
+          "pct_change_20d": 11.408495762287863,
           "high_52w": 487.4700012207031,
-          "low_52w": 286.3800048828125,
-          "pct_from_52w_high": -27.16269787485045,
-          "pct_from_52w_low": 23.982118690124786
+          "low_52w": 291.2099914550781,
+          "pct_from_52w_high": -27.160644463235386,
+          "pct_from_52w_low": 21.929198084878077
         },
-        "freshness": "weekend_or_holiday_possible"
+        "freshness": "fresh"
       },
       "AVGO": {
-        "date": "2026-12-18",
-        "open": 385.5899963378906,
-        "high": 395.0,
-        "low": 381.9599914550781,
-        "close": 391.04998779296875,
-        "previous_close": 389.04998779296875,
-        "pct_change": 0.5140727574227011,
-        "volume": 100285300.0,
-        "intraday_or_latest_price": 391.04998779296875,
-        "intraday_vs_previous_close_pct": 0.5140727574227011,
+        "date": "2026-12-21",
+        "open": 393.80499267578125,
+        "high": 403.0,
+        "low": 391.1099853515625,
+        "close": 392.2250061035156,
+        "previous_close": 391.04998779296875,
+        "pct_change": 0.3004777770684752,
+        "volume": 9226503.0,
+        "intraday_or_latest_price": 392.2250061035156,
+        "intraday_vs_previous_close_pct": 0.3004777770684752,
         "technical": {
-          "pct_change_5d": 11.473774629591581,
-          "pct_change_20d": 12.808306556538685,
+          "pct_change_5d": 12.669485121496994,
+          "pct_change_20d": 28.8476073010004,
           "high_52w": 495.0,
           "low_52w": 278.0,
-          "pct_from_52w_high": -21.000002466066913,
-          "pct_from_52w_low": 40.665463234880846
+          "pct_from_52w_high": -20.762625029592808,
+          "pct_from_52w_low": 41.088131691912096
         },
-        "freshness": "weekend_or_holiday_possible"
+        "freshness": "fresh"
       },
       "MSFT": {
-        "date": "2026-12-18",
-        "open": 445.2200012207031,
-        "high": 453.760009765625,
-        "low": 441.7799987792969,
-        "close": 452.1499938964844,
-        "previous_close": 439.20001220703125,
-        "pct_change": 2.9485385540810816,
-        "volume": 62650500.0,
-        "intraday_or_latest_price": 452.1499938964844,
-        "intraday_vs_previous_close_pct": 2.9485385540810816,
+        "date": "2026-12-21",
+        "open": 460.44000244140625,
+        "high": 465.739501953125,
+        "low": 459.4505920410156,
+        "close": 461.6099853515625,
+        "previous_close": 452.1499938964844,
+        "pct_change": 2.092224169584722,
+        "volume": 11191622.0,
+        "intraday_or_latest_price": 461.6099853515625,
+        "intraday_vs_previous_close_pct": 2.092224169584722,
         "technical": {
-          "pct_change_5d": 2.782385063417747,
-          "pct_change_20d": -9.261488064827839,
+          "pct_change_5d": 7.804942366614331,
+          "pct_change_20d": -4.7283918479290925,
           "high_52w": 559.1500244140625,
           "low_52w": 349.20001220703125,
-          "pct_from_52w_high": -19.136193480399875,
-          "pct_from_52w_low": 29.481666119878835
+          "pct_from_52w_high": -17.444341375950568,
+          "pct_from_52w_low": 32.19071283361996
         },
-        "freshness": "weekend_or_holiday_possible"
+        "freshness": "fresh"
       },
       "GOOGL": {
-        "date": "2026-12-18",
-        "open": 279.32000732421875,
-        "high": 283.2699890136719,
-        "low": 276.0299987792969,
-        "close": 282.489990234375,
-        "previous_close": 279.9200134277344,
-        "pct_change": 0.9181111329519487,
-        "volume": 59295200.0,
-        "intraday_or_latest_price": 282.489990234375,
-        "intraday_vs_previous_close_pct": 0.9181111329519487,
+        "date": "2026-12-21",
+        "open": 294.4574890136719,
+        "high": 296.69000244140625,
+        "low": 289.9100036621094,
+        "close": 290.2699890136719,
+        "previous_close": 282.489990234375,
+        "pct_change": 2.754079453520464,
+        "volume": 18513285.0,
+        "intraday_or_latest_price": 290.2699890136719,
+        "intraday_vs_previous_close_pct": 2.754079453520464,
         "technical": {
-          "pct_change_5d": 5.073455019974049,
-          "pct_change_20d": 3.6052176484407727,
+          "pct_change_5d": 8.882551108845039,
+          "pct_change_20d": 9.416103005824317,
           "high_52w": 408.6099853515625,
           "low_52w": 259.0,
-          "pct_from_52w_high": -30.86561749309077,
-          "pct_from_52w_low": 9.069494298986491
+          "pct_from_52w_high": -28.96160166914974,
+          "pct_from_52w_low": 12.073354831533534
         },
-        "freshness": "weekend_or_holiday_possible"
+        "freshness": "fresh"
       },
       "META": {
-        "date": "2026-12-18",
-        "open": 710.760009765625,
-        "high": 716.3800048828125,
-        "low": 706.7000122070312,
-        "close": 712.4600219726562,
-        "previous_close": 703.7999877929688,
-        "pct_change": 1.2304680775633958,
-        "volume": 19660800.0,
-        "intraday_or_latest_price": 712.4600219726562,
-        "intraday_vs_previous_close_pct": 1.2304680775633958,
+        "date": "2026-12-21",
+        "open": 725.0750122070312,
+        "high": 735.8800048828125,
+        "low": 722.5900268554688,
+        "close": 729.0045166015625,
+        "previous_close": 712.4600219726562,
+        "pct_change": 2.322164629405865,
+        "volume": 7068671.0,
+        "intraday_or_latest_price": 729.0045166015625,
+        "intraday_vs_previous_close_pct": 2.322164629405865,
         "technical": {
-          "pct_change_5d": 3.654667869716488,
-          "pct_change_20d": 19.496168692982362,
+          "pct_change_5d": 10.599341627042369,
+          "pct_change_20d": 29.98439513830038,
           "high_52w": 779.8200073242188,
           "low_52w": 520.260009765625,
-          "pct_from_52w_high": -8.637888835744745,
-          "pct_from_52w_low": 36.943068580961395
+          "pct_from_52w_high": -6.516310205609943,
+          "pct_from_52w_low": 40.12311208197148
         },
-        "freshness": "weekend_or_holiday_possible"
+        "freshness": "fresh"
       },
       "AMZN": {
-        "date": "2026-12-18",
-        "open": 260.8999938964844,
-        "high": 266.7099914550781,
-        "low": 258.8900146484375,
-        "close": 264.3800048828125,
-        "previous_close": 259.42999267578125,
-        "pct_change": 1.9080339000037805,
-        "volume": 89609600.0,
-        "intraday_or_latest_price": 264.3800048828125,
-        "intraday_vs_previous_close_pct": 1.9080339000037805,
+        "date": "2026-12-21",
+        "open": 268.05999755859375,
+        "high": 269.6300048828125,
+        "low": 267.03009033203125,
+        "close": 268.19989013671875,
+        "previous_close": 264.3800048828125,
+        "pct_change": 1.4448465025180157,
+        "volume": 13790428.0,
+        "intraday_or_latest_price": 268.19989013671875,
+        "intraday_vs_previous_close_pct": 1.4448465025180157,
         "technical": {
-          "pct_change_5d": 4.750586600958573,
-          "pct_change_20d": 2.7237090176083445,
+          "pct_change_5d": 5.890670968623457,
+          "pct_change_20d": 8.662135231369517,
           "high_52w": 287.20001220703125,
           "low_52w": 196.0,
-          "pct_from_52w_high": -7.945684663748798,
-          "pct_from_52w_low": 34.88775759327167
+          "pct_from_52w_high": -6.615641108196069,
+          "pct_from_52w_low": 36.83667864118303
         },
-        "freshness": "weekend_or_holiday_possible"
+        "freshness": "fresh"
       },
       "AMBA": {
-        "date": "2026-12-18",
-        "open": 34.369998931884766,
-        "high": 34.95000076293945,
-        "low": 33.79999923706055,
-        "close": 34.709999084472656,
-        "previous_close": 34.540000915527344,
-        "pct_change": 0.4921776619551066,
-        "volume": 2829700.0,
-        "intraday_or_latest_price": 34.709999084472656,
-        "intraday_vs_previous_close_pct": 0.4921776619551066,
+        "date": "2026-12-21",
+        "open": 34.5099983215332,
+        "high": 34.86669921875,
+        "low": 33.939998626708984,
+        "close": 34.6349983215332,
+        "previous_close": 34.709999084472656,
+        "pct_change": -0.21607826251140994,
+        "volume": 453183.0,
+        "intraday_or_latest_price": 34.6349983215332,
+        "intraday_vs_previous_close_pct": -0.21607826251140994,
         "technical": {
-          "pct_change_5d": 12.040024523406023,
-          "pct_change_20d": -41.09961156503829,
+          "pct_change_5d": 16.22482955791369,
+          "pct_change_20d": -34.73714241435908,
           "high_52w": 96.36000061035156,
           "low_52w": 29.700000762939453,
-          "pct_from_52w_high": -63.978830568060516,
-          "pct_from_52w_low": 16.86868078395751
+          "pct_from_52w_high": -64.05666448510534,
+          "pct_from_52w_low": 16.61615296909953
         },
-        "freshness": "weekend_or_holiday_possible"
+        "freshness": "fresh"
       }
     }
   }
