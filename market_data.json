@@ -1,6 +1,6 @@
 {
   "schema_version": "market-data-v2",
-  "generated_at": "2026-12-22 17:51:35 CST",
+  "generated_at": "2026-12-22 20:15:04 CST",
   "generated_timezone": "Asia/Taipei",
   "market_mode": "full",
   "privacy_note": "This file contains market data only. No personal holdings, cash, target allocation, or buy/sell recommendations are included.",
@@ -224,21 +224,21 @@
       "^VIX": {
         "date": "2026-12-22",
         "open": 17.5,
-        "high": 17.65999984741211,
+        "high": 17.809999465942383,
         "low": 17.459999084472656,
-        "close": 17.59000015258789,
+        "close": 17.739999771118164,
         "previous_close": 17.0,
-        "pct_change": 3.47058913286995,
+        "pct_change": 4.35293983010685,
         "volume": 0.0,
-        "intraday_or_latest_price": 17.59000015258789,
-        "intraday_vs_previous_close_pct": 3.47058913286995,
+        "intraday_or_latest_price": 17.739999771118164,
+        "intraday_vs_previous_close_pct": 4.35293983010685,
         "technical": {
-          "pct_change_5d": -30.748029855263027,
-          "pct_change_20d": -33.27010718778093,
+          "pct_change_5d": -30.157480167140815,
+          "pct_change_20d": -32.70106464204075,
           "high_52w": 40.029998779296875,
           "low_52w": 13.380000114440918,
-          "pct_from_52w_high": -56.05795481141691,
-          "pct_from_52w_low": 31.46487296067477
+          "pct_from_52w_high": -55.68323679217018,
+          "pct_from_52w_low": 32.58594633322565
         },
         "freshness": "fresh"
       },
