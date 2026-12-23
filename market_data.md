@@ -1,6 +1,6 @@
 # Public Market Data
 
-- Generated at: 2026-12-24 05:07:41 CST
+- Generated at: 2026-12-24 06:38:12 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
@@ -62,12 +62,12 @@
 - Open: 728.510009765625
 - High: 734.8099975585938
 - Low: 726.9500122070312
-- Close: 734.4600219726562
+- Close: 734.4400024414062
 - Previous close: 731.47998046875
-- Pct change: 0.4073989150046975
-- Intraday/latest price: 734.4600219726562
-- Intraday vs previous close pct: 0.4073989150046975
-- Technical: {'pct_change_5d': 6.664538704897405, 'pct_change_20d': 1.684924935349419, 'high_52w': 781.6199951171875, 'low_52w': 629.280029296875, 'pct_from_52w_high': -6.033619078214681, 'pct_from_52w_low': 16.71433825626152}
+- Pct change: 0.404662062078498
+- Intraday/latest price: 734.4400024414062
+- Intraday vs previous close pct: 0.404662062078498
+- Technical: {'pct_change_5d': 6.66163129809243, 'pct_change_20d': 1.6821532602799838, 'high_52w': 781.6199951171875, 'low_52w': 629.280029296875, 'pct_from_52w_high': -6.036180365205168, 'pct_from_52w_low': 16.711156917220404}
 - Freshness: fresh
 
 ### QQQ
@@ -126,13 +126,13 @@
 - Date: 2026-12-23
 - Open: 17.260000228881836
 - High: 17.5
-- Low: 15.779999732971191
-- Close: 15.829999923706055
+- Low: 15.680000305175781
+- Close: 15.680000305175781
 - Previous close: 17.0
-- Pct change: -6.882353389964379
-- Intraday/latest price: 15.829999923706055
-- Intraday vs previous close pct: -6.882353389964379
-- Technical: {'pct_change_5d': -37.67716471870549, 'pct_change_20d': -39.94689090602821, 'high_52w': 40.029998779296875, 'low_52w': 13.380000114440918, 'pct_from_52w_high': -60.454657990413985, 'pct_from_52w_low': 18.310910226531863}
+- Pct change: -7.764704087201291
+- Intraday/latest price: 15.680000305175781
+- Intraday vs previous close pct: -7.764704087201291
+- Technical: {'pct_change_5d': -38.2677144068277, 'pct_change_20d': -40.51593345176839, 'high_52w': 40.029998779296875, 'low_52w': 13.380000114440918, 'pct_from_52w_high': -60.82937600966072, 'pct_from_52w_low': 17.18983685398099}
 - Freshness: fresh
 
 ### NVDA
@@ -153,12 +153,12 @@
 - Open: 339.5299987792969
 - High: 350.3450012207031
 - Low: 338.9700012207031
-- Close: 349.739990234375
+- Close: 349.8500061035156
 - Previous close: 358.0400085449219
-- Pct change: -2.318181798810204
-- Intraday/latest price: 349.739990234375
-- Intraday vs previous close pct: -2.318181798810204
-- Technical: {'pct_change_5d': 10.185560064036814, 'pct_change_20d': -3.8118854885813014, 'high_52w': 487.4700012207031, 'low_52w': 296.2300109863281, 'pct_from_52w_high': -28.254048585847347, 'pct_from_52w_low': 18.063659070152926}
+- Pct change: -2.2874545430524695
+- Intraday/latest price: 349.8500061035156
+- Intraday vs previous close pct: -2.2874545430524695
+- Technical: {'pct_change_5d': 10.220220556104277, 'pct_change_20d': -3.7816280993365647, 'high_52w': 487.4700012207031, 'low_52w': 296.2300109863281, 'pct_from_52w_high': -28.231479839285477, 'pct_from_52w_low': 18.10079773438695}
 - Freshness: fresh
 
 ### AVGO
