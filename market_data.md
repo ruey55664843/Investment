@@ -1,6 +1,6 @@
 # Public Market Data
 
-- Generated at: 2026-12-28 18:52:40 CST
+- Generated at: 2026-12-28 18:55:04 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
@@ -127,12 +127,12 @@
 - Open: 17.139999389648438
 - High: 17.229999542236328
 - Low: 16.969999313354492
-- Close: 17.15999984741211
+- Close: 17.170000076293945
 - Previous close: 14.819999694824219
-- Pct change: 15.789475038957779
-- Intraday/latest price: 17.15999984741211
-- Intraday vs previous close pct: 15.789475038957779
-- Technical: {'pct_change_5d': -1.3225966090213759, 'pct_change_20d': -27.929440435487518, 'high_52w': 40.029998779296875, 'low_52w': 13.800000190734863, 'pct_from_52w_high': -57.13214996077618, 'pct_from_52w_low': 24.347823262590286}
+- Pct change: 15.856952968025006
+- Intraday/latest price: 17.170000076293945
+- Intraday vs previous close pct: 15.856952968025006
+- Technical: {'pct_change_5d': -1.2650909780103192, 'pct_change_20d': -27.88744031324417, 'high_52w': 40.029998779296875, 'low_52w': 13.800000190734863, 'pct_from_52w_high': -57.10716812418665, 'pct_from_52w_low': 24.420288688268688}
 - Freshness: fresh
 
 ### NVDA
