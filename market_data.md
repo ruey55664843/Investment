@@ -1,7 +1,7 @@
 # Public Market Data
 
-- Generated at: 2026-12-28 07:01:30 CST
-- Market mode: full
+- Generated at: 2026-12-28 11:00:01 CST
+- Market mode: tw_intraday
 - Privacy: market data only; no personal holdings or recommendations.
 
 ## Taiwan
