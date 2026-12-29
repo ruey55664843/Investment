@@ -1,6 +1,6 @@
 # Public Market Data
 
-- Generated at: 2026-12-29 18:27:24 CST
+- Generated at: 2026-12-29 19:47:49 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
@@ -125,14 +125,14 @@
 ### ^VIX
 - Date: 2026-12-29
 - Open: 15.550000190734863
-- High: 15.970000267028809
+- High: 16.049999237060547
 - Low: 15.5
-- Close: 15.970000267028809
+- Close: 15.989999771118164
 - Previous close: 15.430000305175781
-- Pct change: 3.499675639487143
-- Intraday/latest price: 15.970000267028809
-- Intraday vs previous close pct: 3.499675639487143
-- Technical: {'pct_change_5d': -6.05882195865407, 'pct_change_20d': -27.276862783110133, 'high_52w': 40.029998779296875, 'low_52w': 13.800000190734863, 'pct_from_52w_high': -60.104919425357714, 'pct_from_52w_low': 15.724638016678094}
+- Pct change: 3.6292900509829362
+- Intraday/latest price: 15.989999771118164
+- Intraday vs previous close pct: 3.6292900509829362
+- Technical: {'pct_change_5d': -5.941177816951981, 'pct_change_20d': -27.18579035631984, 'high_52w': 40.029998779296875, 'low_52w': 13.800000190734863, 'pct_from_52w_high': -60.05495813457772, 'pct_from_52w_low': 15.869561957351541}
 - Freshness: fresh
 
 ### NVDA
