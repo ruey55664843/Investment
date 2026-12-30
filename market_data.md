@@ -1,6 +1,6 @@
 # Public Market Data
 
-- Generated at: 2026-12-30 08:52:01 CST
+- Generated at: 2026-12-30 15:27:07 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
@@ -14,45 +14,45 @@
 - Freshness: fresh
 
 ### 0050 元大台灣50
-- Price date: 2026-12-29
-- Open: 90.35
-- High: 91.2
-- Low: 89.45
-- Close: 90.8
-- Spread: 1.95
-- Trading volume: 82152056
+- Price date: 2026-12-30
+- Open: 90.5
+- High: 91.7
+- Low: 89.8
+- Close: 91.5
+- Spread: 0.7
+- Trading volume: 77849291
 - Foreign investor buy/sell: -20910
 - Investment trust buy/sell: 2200000
 - Margin delta estimated: -896
-- Technical: {'pct_change_5d': -2.522812667740215, 'pct_change_20d': -6.295149638802899, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -22.06008583690987, 'pct_from_60d_low': 7.519242155121364}
+- Technical: {'pct_change_5d': 1.1608623548922115, 'pct_change_20d': -6.537282941777334, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -21.45922746781116, 'pct_from_60d_low': 8.348134991118993}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
 ### 00988A 主動統一台股增長
-- Price date: 2026-12-29
-- Open: 13.44
-- High: 13.56
-- Low: 13.44
-- Close: 13.5
-- Spread: 0.06
-- Trading volume: 10629861
+- Price date: 2026-12-30
+- Open: 13.5
+- High: 13.66
+- Low: 13.5
+- Close: 13.65
+- Spread: 0.15
+- Trading volume: 6077815
 - Foreign investor buy/sell: 7448000
 - Investment trust buy/sell: 0
 - Margin delta estimated: -201
-- Technical: {'pct_change_5d': -1.6034985422740622, 'pct_change_20d': 8.346709470304958, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -23.295454545454554, 'pct_from_60d_low': 16.279069767441868}
+- Technical: {'pct_change_5d': 1.9417475728155331, 'pct_change_20d': 6.8075117370892, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -22.443181818181824, 'pct_from_60d_low': 17.57105943152455}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
 ### 6005 群益證
-- Price date: 2026-12-29
-- Open: 23.65
+- Price date: 2026-12-30
+- Open: 23.6
 - High: 23.85
-- Low: 23.5
+- Low: 23.55
 - Close: 23.65
-- Spread: 0.15
-- Trading volume: 1756705
+- Spread: 0.0
+- Trading volume: 1528801
 - Foreign investor buy/sell: 20191
 - Investment trust buy/sell: 0
 - Margin delta estimated: -3
-- Technical: {'pct_change_5d': -2.0703933747411973, 'pct_change_20d': -2.0703933747411973, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -28.333333333333332, 'pct_from_60d_low': 6.772009029345383}
+- Technical: {'pct_change_5d': -1.4583333333333393, 'pct_change_20d': -4.6370967741935605, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -28.333333333333332, 'pct_from_60d_low': 6.772009029345383}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
 
 ## US
@@ -74,7 +74,7 @@
 - Date: 2026-12-29
 - Open: 676.469970703125
 - High: 679.3300170898438
-- Low: 673.2949829101562
+- Low: 673.2999877929688
 - Close: 674.719970703125
 - Previous close: 678.6699829101562
 - Pct change: -0.5820225303163507
@@ -86,19 +86,19 @@
 ### ^IXIC
 - Date: 2026-12-29
 - Open: 25056.5390625
-- High: 25114.6484375
-- Low: 24882.173828125
-- Close: 24936.33203125
+- High: 25114.650390625
+- Low: 24882.169921875
+- Close: 24936.330078125
 - Previous close: 25090.630859375
-- Pct change: -0.6149659169185306
-- Intraday/latest price: 24936.33203125
-- Intraday vs previous close pct: -0.6149659169185306
-- Technical: {'pct_change_5d': -0.32356542317977244, 'pct_change_20d': 1.8673849206868542, 'high_52w': 27722.75, 'low_52w': 20690.25, 'pct_from_52w_high': -10.051015749700154, 'pct_from_52w_low': 20.52213980618891}
+- Pct change: -0.6149737011986955
+- Intraday/latest price: 24936.330078125
+- Intraday vs previous close pct: -0.6149737011986955
+- Technical: {'pct_change_5d': -0.32357323028372464, 'pct_change_20d': 1.8673769419778719, 'high_52w': 27722.75, 'low_52w': 20690.25, 'pct_from_52w_high': -10.051022794906705, 'pct_from_52w_low': 20.52213036635613}
 - Freshness: fresh
 
 ### SOXX
 - Date: 2026-12-29
-- Open: 141.0449981689453
+- Open: 141.0500030517578
 - High: 142.2899932861328
 - Low: 139.3800048828125
 - Close: 139.97000122070312
@@ -112,7 +112,7 @@
 ### SMH
 - Date: 2026-12-29
 - Open: 447.54998779296875
-- High: 451.07501220703125
+- High: 451.0799865722656
 - Low: 442.54998779296875
 - Close: 444.0299987792969
 - Previous close: 451.8800048828125
@@ -137,8 +137,8 @@
 
 ### NVDA
 - Date: 2026-12-29
-- Open: 141.85499572753906
-- High: 143.15060424804688
+- Open: 141.86000061035156
+- High: 143.14999389648438
 - Low: 139.3300018310547
 - Close: 140.11000061035156
 - Previous close: 141.85000610351562
@@ -151,7 +151,7 @@
 ### TSM
 - Date: 2026-12-29
 - Open: 346.5
-- High: 347.6600036621094
+- High: 347.70001220703125
 - Low: 342.3699951171875
 - Close: 342.5899963378906
 - Previous close: 348.0299987792969
@@ -163,9 +163,9 @@
 
 ### AVGO
 - Date: 2026-12-29
-- Open: 399.8500061035156
+- Open: 400.0
 - High: 405.6499938964844
-- Low: 397.5799865722656
+- Low: 397.5
 - Close: 397.9800109863281
 - Previous close: 404.1199951171875
 - Pct change: -1.5193467794333948
@@ -176,8 +176,8 @@
 
 ### MSFT
 - Date: 2026-12-29
-- Open: 465.1625061035156
-- High: 465.2699890136719
+- Open: 465.29998779296875
+- High: 465.29998779296875
 - Low: 459.30999755859375
 - Close: 461.8399963378906
 - Previous close: 463.7300109863281
@@ -190,7 +190,7 @@
 ### GOOGL
 - Date: 2026-12-29
 - Open: 289.3699951171875
-- High: 290.3900146484375
+- High: 290.3999938964844
 - Low: 284.54998779296875
 - Close: 285.54998779296875
 - Previous close: 290.1600036621094
@@ -202,9 +202,9 @@
 
 ### META
 - Date: 2026-12-29
-- Open: 726.219970703125
-- High: 728.4498901367188
-- Low: 719.73388671875
+- Open: 726.4400024414062
+- High: 728.4500122070312
+- Low: 719.6099853515625
 - Close: 722.0700073242188
 - Previous close: 729.1099853515625
 - Pct change: -0.9655577579216978
@@ -215,7 +215,7 @@
 
 ### AMZN
 - Date: 2026-12-29
-- Open: 273.25
+- Open: 273.2900085449219
 - High: 274.6300048828125
 - Low: 272.3699951171875
 - Close: 273.989990234375
