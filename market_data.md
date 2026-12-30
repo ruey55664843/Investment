@@ -1,6 +1,6 @@
 # Public Market Data
 
-- Generated at: 2026-12-30 15:27:07 CST
+- Generated at: 2026-12-30 18:19:50 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
@@ -21,8 +21,8 @@
 - Close: 91.5
 - Spread: 0.7
 - Trading volume: 77849291
-- Foreign investor buy/sell: -20910
-- Investment trust buy/sell: 2200000
+- Foreign investor buy/sell: -21041017
+- Investment trust buy/sell: 7730000
 - Margin delta estimated: -896
 - Technical: {'pct_change_5d': 1.1608623548922115, 'pct_change_20d': -6.537282941777334, 'high_60d': 116.5, 'low_60d': 84.45, 'pct_from_60d_high': -21.45922746781116, 'pct_from_60d_low': 8.348134991118993}
 - Freshness: {'price': 'fresh', 'institutional': 'fresh', 'margin': 'fresh'}
@@ -35,7 +35,7 @@
 - Close: 13.65
 - Spread: 0.15
 - Trading volume: 6077815
-- Foreign investor buy/sell: 7448000
+- Foreign investor buy/sell: 3308000
 - Investment trust buy/sell: 0
 - Margin delta estimated: -201
 - Technical: {'pct_change_5d': 1.9417475728155331, 'pct_change_20d': 6.8075117370892, 'high_60d': 17.6, 'low_60d': 11.61, 'pct_from_60d_high': -22.443181818181824, 'pct_from_60d_low': 17.57105943152455}
@@ -49,7 +49,7 @@
 - Close: 23.65
 - Spread: 0.0
 - Trading volume: 1528801
-- Foreign investor buy/sell: 20191
+- Foreign investor buy/sell: -288223
 - Investment trust buy/sell: 0
 - Margin delta estimated: -3
 - Technical: {'pct_change_5d': -1.4583333333333393, 'pct_change_20d': -4.6370967741935605, 'high_60d': 33.0, 'low_60d': 22.15, 'pct_from_60d_high': -28.333333333333332, 'pct_from_60d_low': 6.772009029345383}
@@ -123,16 +123,16 @@
 - Freshness: fresh
 
 ### ^VIX
-- Date: 2026-12-29
-- Open: 15.550000190734863
-- High: 16.059999465942383
-- Low: 15.40999984741211
-- Close: 15.550000190734863
-- Previous close: 15.430000305175781
-- Pct change: 0.7777050109249117
-- Intraday/latest price: 15.550000190734863
-- Intraday vs previous close pct: 0.7777050109249117
-- Technical: {'pct_change_5d': -8.529410642736101, 'pct_change_20d': -29.189431516279697, 'high_52w': 40.029998779296875, 'low_52w': 13.800000190734863, 'pct_from_52w_high': -61.154132738127466, 'pct_from_52w_low': 12.681159245018891}
+- Date: 2026-12-30
+- Open: 15.779999732971191
+- High: 15.850000381469727
+- Low: 15.619999885559082
+- Close: 15.699999809265137
+- Previous close: 15.550000190734863
+- Pct change: 0.9646277600668274
+- Intraday/latest price: 15.699999809265137
+- Intraday vs previous close pct: 0.9646277600668274
+- Technical: {'pct_change_5d': -9.510089544244826, 'pct_change_20d': -18.4839064242492, 'high_52w': 40.029998779296875, 'low_52w': 13.800000190734863, 'pct_from_52w_high': -60.77941471888072, 'pct_from_52w_low': 13.768112987461457}
 - Freshness: fresh
 
 ### NVDA
