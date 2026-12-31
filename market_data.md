@@ -1,6 +1,6 @@
 # Public Market Data
 
-- Generated at: 2026-12-31 16:42:40 CST
+- Generated at: 2026-12-31 18:13:09 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
@@ -20,7 +20,7 @@
 - Low: 89.95
 - Close: 90.9
 - Spread: -0.6
-- Trading volume: 53969696
+- Trading volume: 55569696
 - Foreign investor buy/sell: -2061212
 - Investment trust buy/sell: 3382000
 - Margin delta estimated: -97
@@ -125,14 +125,14 @@
 ### ^VIX
 - Date: 2026-12-31
 - Open: 17.6200008392334
-- High: 17.670000076293945
-- Low: 17.56999969482422
-- Close: 17.579999923706055
+- High: 17.860000610351562
+- Low: 17.540000915527344
+- Close: 17.59000015258789
 - Previous close: 16.81999969482422
-- Pct change: 4.518431882705087
-- Intraday/latest price: 17.579999923706055
-- Intraday vs previous close pct: 4.518431882705087
-- Technical: {'pct_change_5d': 12.117344270096142, 'pct_change_20d': -4.3525531751285484, 'high_52w': 40.029998779296875, 'low_52w': 13.800000190734863, 'pct_from_52w_high': -56.08293664800645, 'pct_from_52w_low': 27.391302034249488}
+- Pct change: 4.577886276660359
+- Intraday/latest price: 17.59000015258789
+- Intraday vs previous close pct: 4.577886276660359
+- Technical: {'pct_change_5d': 12.181121238764515, 'pct_change_20d': -4.298144963276274, 'high_52w': 40.029998779296875, 'low_52w': 13.800000190734863, 'pct_from_52w_high': -56.05795481141691, 'pct_from_52w_low': 27.46376745992789}
 - Freshness: fresh
 
 ### NVDA
