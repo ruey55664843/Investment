@@ -1,6 +1,6 @@
 {
   "schema_version": "market-data-v2",
-  "generated_at": "2027-01-01 05:44:40 CST",
+  "generated_at": "2027-01-01 06:22:19 CST",
   "generated_timezone": "Asia/Taipei",
   "market_mode": "full",
   "privacy_note": "This file contains market data only. No personal holdings, cash, target allocation, or buy/sell recommendations are included.",
@@ -124,7 +124,7 @@
         "close": 723.4099731445312,
         "previous_close": 729.6099853515625,
         "pct_change": -0.8497707448512748,
-        "volume": 58792756.0,
+        "volume": 64953129.0,
         "intraday_or_latest_price": 723.4099731445312,
         "intraday_vs_previous_close_pct": -0.8497707448512748,
         "technical": {
@@ -145,7 +145,7 @@
         "close": 662.52001953125,
         "previous_close": 669.6300048828125,
         "pct_change": -1.061778190899132,
-        "volume": 33571081.0,
+        "volume": 33883396.0,
         "intraday_or_latest_price": 662.52001953125,
         "intraday_vs_previous_close_pct": -1.061778190899132,
         "technical": {
@@ -166,7 +166,7 @@
         "close": 24493.16796875,
         "previous_close": 24729.8203125,
         "pct_change": -0.9569513274238384,
-        "volume": 5819320000.0,
+        "volume": 5886033000.0,
         "intraday_or_latest_price": 24493.16796875,
         "intraday_vs_previous_close_pct": -0.9569513274238384,
         "technical": {
@@ -187,7 +187,7 @@
         "close": 135.6699981689453,
         "previous_close": 137.82000732421875,
         "pct_change": -1.560012364689245,
-        "volume": 18546613.0,
+        "volume": 19026084.0,
         "intraday_or_latest_price": 135.6699981689453,
         "intraday_vs_previous_close_pct": -1.560012364689245,
         "technical": {
@@ -208,7 +208,7 @@
         "close": 431.0400085449219,
         "previous_close": 437.1400146484375,
         "pct_change": -1.3954353065622316,
-        "volume": 6226459.0,
+        "volume": 6461968.0,
         "intraday_or_latest_price": 431.0400085449219,
         "intraday_vs_previous_close_pct": -1.3954353065622316,
         "technical": {
@@ -250,7 +250,7 @@
         "close": 134.85000610351562,
         "previous_close": 136.6699981689453,
         "pct_change": -1.3316690493987537,
-        "volume": 139197938.0,
+        "volume": 139787428.0,
         "intraday_or_latest_price": 134.85000610351562,
         "intraday_vs_previous_close_pct": -1.3316690493987537,
         "technical": {
@@ -271,7 +271,7 @@
         "close": 339.0899963378906,
         "previous_close": 341.3800048828125,
         "pct_change": -0.6708092191011539,
-        "volume": 7369543.0,
+        "volume": 7391703.0,
         "intraday_or_latest_price": 339.0899963378906,
         "intraday_vs_previous_close_pct": -0.6708092191011539,
         "technical": {
@@ -288,11 +288,11 @@
         "date": "2026-12-31",
         "open": 390.6520080566406,
         "high": 391.8450012207031,
-        "low": 385.25,
+        "low": 385.260009765625,
         "close": 386.8500061035156,
         "previous_close": 393.69000244140625,
         "pct_change": -1.7374066639928576,
-        "volume": 14105244.0,
+        "volume": 14133989.0,
         "intraday_or_latest_price": 386.8500061035156,
         "intraday_vs_previous_close_pct": -1.7374066639928576,
         "technical": {
@@ -309,11 +309,11 @@
         "date": "2026-12-31",
         "open": 461.3900146484375,
         "high": 462.6000061035156,
-        "low": 452.9700012207031,
+        "low": 452.989990234375,
         "close": 457.30999755859375,
         "previous_close": 462.1700134277344,
         "pct_change": -1.0515645169395071,
-        "volume": 14218405.0,
+        "volume": 14545148.0,
         "intraday_or_latest_price": 457.30999755859375,
         "intraday_vs_previous_close_pct": -1.0515645169395071,
         "technical": {
@@ -330,11 +330,11 @@
         "date": "2026-12-31",
         "open": 280.4549865722656,
         "high": 281.8800048828125,
-        "low": 277.9599914550781,
+        "low": 277.95001220703125,
         "close": 281.25,
         "previous_close": 282.04998779296875,
         "pct_change": -0.2836333372068678,
-        "volume": 20457227.0,
+        "volume": 20620335.0,
         "intraday_or_latest_price": 281.25,
         "intraday_vs_previous_close_pct": -0.2836333372068678,
         "technical": {
@@ -355,7 +355,7 @@
         "close": 703.1300048828125,
         "previous_close": 705.1900024414062,
         "pct_change": -0.2921195070068938,
-        "volume": 13305201.0,
+        "volume": 14042412.0,
         "intraday_or_latest_price": 703.1300048828125,
         "intraday_vs_previous_close_pct": -0.2921195070068938,
         "technical": {
@@ -376,7 +376,7 @@
         "close": 270.0199890136719,
         "previous_close": 271.8399963378906,
         "pct_change": -0.6695141806713822,
-        "volume": 24457490.0,
+        "volume": 24728419.0,
         "intraday_or_latest_price": 270.0199890136719,
         "intraday_vs_previous_close_pct": -0.6695141806713822,
         "technical": {
@@ -397,7 +397,7 @@
         "close": 31.15999984741211,
         "previous_close": 31.219999313354492,
         "pct_change": -0.19218279071747668,
-        "volume": 1140855.0,
+        "volume": 1141021.0,
         "intraday_or_latest_price": 31.15999984741211,
         "intraday_vs_previous_close_pct": -0.19218279071747668,
         "technical": {
