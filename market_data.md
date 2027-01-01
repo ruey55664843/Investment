@@ -1,6 +1,6 @@
 # Public Market Data
 
-- Generated at: 2027-01-01 10:57:09 CST
+- Generated at: 2027-01-01 18:31:21 CST
 - Market mode: full
 - Privacy: market data only; no personal holdings or recommendations.
 
@@ -85,15 +85,15 @@
 
 ### ^IXIC
 - Date: 2026-12-31
-- Open: 24691.87890625
-- High: 24704.32421875
-- Low: 24283.197265625
-- Close: 24493.16796875
+- Open: 24691.880859375
+- High: 24704.3203125
+- Low: 24283.19921875
+- Close: 24493.169921875
 - Previous close: 24729.8203125
-- Pct change: -0.9569513274238384
-- Intraday/latest price: 24493.16796875
-- Intraday vs previous close pct: -0.9569513274238384
-- Technical: {'pct_change_5d': -2.14069201709145, 'pct_change_20d': -0.7932347175287457, 'high_52w': 27722.75, 'low_52w': 20690.25, 'pct_from_52w_high': -11.649573116844469, 'pct_from_52w_low': 18.38024175034134}
+- Pct change: -0.9569434295702561
+- Intraday/latest price: 24493.169921875
+- Intraday vs previous close pct: -0.9569434295702561
+- Technical: {'pct_change_5d': -2.140684213631272, 'pct_change_20d': -0.7932268066201287, 'high_52w': 27722.75, 'low_52w': 20690.25, 'pct_from_52w_high': -11.649566071637917, 'pct_from_52w_low': 18.380251190174125}
 - Freshness: fresh
 
 ### SOXX
@@ -130,8 +130,8 @@
 - Close: 17.690000534057617
 - Previous close: 16.81999969482422
 - Pct change: 5.172418876446905
-- Intraday/latest price: 17.690000534057617
-- Intraday vs previous close pct: 5.172418876446905
+- Intraday/latest price: 17.69
+- Intraday vs previous close pct: 5.172415701312372
 - Technical: {'pct_change_5d': 12.818878761235485, 'pct_change_20d': -3.7540732220588735, 'high_52w': 40.029998779296875, 'low_52w': 13.800000190734863, 'pct_from_52w_high': -55.80814121031972, 'pct_from_52w_low': 28.188407895345158}
 - Freshness: fresh
 
