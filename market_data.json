@@ -1,14 +1,14 @@
 {
   "schema_version": "market-data-v2",
-  "generated_at": "2027-01-02 22:08:32 CST",
+  "generated_at": "2027-01-03 03:32:32 CST",
   "generated_timezone": "Asia/Taipei",
   "market_mode": "full",
   "privacy_note": "This file contains market data only. No personal holdings, cash, target allocation, or buy/sell recommendations are included.",
   "taiwan": {
     "source": "FinMind",
     "mode": "tw_intraday_or_latest_available",
-    "lookback_start": "2026-10-04",
-    "lookback_end": "2027-01-02",
+    "lookback_start": "2026-10-05",
+    "lookback_end": "2027-01-03",
     "market_margin": {
       "date": "2026-12-31",
       "today_balance": 421880970000,
